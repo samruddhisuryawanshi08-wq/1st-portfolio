@@ -1,0 +1,3589 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Academic portfolio of Dr. Arvind Kulkarni, Professor & Head of Department, Computer Engineering at Dr. D. Y. Patil College of Engineering and Innovation (DYPCOEI), Pune.">
+  <title>Dr. Arvind Kulkarni | Professor &amp; HOD — DYPCOEI Pune</title>
+
+  <!-- Google Fonts: Playfair Display & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    /* =====================================================================
+       EXECUTIVE MINIMALIST DESIGN SYSTEM
+       Palette: Alabaster (#F8FAFC) · Academic Navy (#0F172A) · Gold (#D97706)
+       ===================================================================== */
+    :root {
+      --bg: #F8FAFC;
+      --bg-alt: #F1F5F9;
+      --surface: #FFFFFF;
+      --navy: #0F172A;
+      --navy-soft: #1E293B;
+      --navy-muted: #334155;
+      --text: #334155;
+      --text-muted: #64748B;
+      --text-subtle: #94A3B8;
+      --gold: #D97706;
+      --gold-deep: #B45309; /* WCAG AA contrast on light surfaces */
+      --gold-light: #F59E0B;
+      --gold-soft: #FEF3C7;
+      --gold-wash: rgba(217, 119, 6, 0.08);
+      --gold-border: rgba(217, 119, 6, 0.32);
+      --border: rgba(15, 23, 42, 0.09);
+      --border-strong: rgba(15, 23, 42, 0.16);
+      --shadow-xs: 0 1px 2px rgba(15, 23, 42, 0.04);
+      --shadow-sm: 0 6px 20px -6px rgba(15, 23, 42, 0.07), 0 2px 6px -2px rgba(15, 23, 42, 0.04);
+      --shadow-md: 0 18px 42px -12px rgba(15, 23, 42, 0.11), 0 4px 12px -4px rgba(15, 23, 42, 0.05);
+      --shadow-lg: 0 28px 64px -16px rgba(15, 23, 42, 0.22);
+      --radius-sm: 8px;
+      --radius-md: 14px;
+      --radius-lg: 20px;
+      --font-serif: 'Playfair Display', Georgia, 'Times New Roman', serif;
+      --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      --container: 1200px;
+      --nav-height: 74px;
+      --ease: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: calc(var(--nav-height) + 18px);
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      font-size: 16px;
+      overflow-x: hidden;
+    }
+
+    body.modal-open {
+      overflow: hidden;
+    }
+
+    h1, h2, h3, h4, .font-serif {
+      font-family: var(--font-serif);
+      color: var(--navy);
+      font-weight: 600;
+      line-height: 1.2;
+      letter-spacing: -0.015em;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button, input, select, textarea {
+      font-family: inherit;
+      font-size: inherit;
+      color: inherit;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    .tabular {
+      font-variant-numeric: tabular-nums;
+    }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    .container {
+      width: min(100% - 2.5rem, var(--container));
+      margin-inline: auto;
+    }
+
+    /* Section Header Pattern */
+    .section {
+      padding: clamp(4.25rem, 7vw, 6.25rem) 0;
+      position: relative;
+    }
+
+    .section--alt {
+      background: linear-gradient(180deg, #FFFFFF 0%, var(--bg) 100%);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-header {
+      max-width: 680px;
+      margin-bottom: clamp(2.25rem, 4vw, 3.25rem);
+    }
+
+    .section-header--split {
+      max-width: none;
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 2rem;
+      flex-wrap: wrap;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      font-family: var(--font-sans);
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--gold-deep);
+      margin-bottom: 0.85rem;
+    }
+
+    .eyebrow::before {
+      content: "";
+      width: 24px;
+      height: 1.5px;
+      background: var(--gold);
+      display: inline-block;
+    }
+
+    .section-title {
+      font-size: clamp(1.95rem, 3.2vw, 2.75rem);
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      margin-bottom: 0.75rem;
+    }
+
+    .section-subtitle {
+      font-size: 1.02rem;
+      color: var(--text-muted);
+      line-height: 1.65;
+    }
+
+    /* Focus visibility */
+    :focus-visible {
+      outline: 2px solid var(--gold);
+      outline-offset: 3px;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.55rem;
+      padding: 0.82rem 1.55rem;
+      border-radius: var(--radius-sm);
+      font-size: 0.92rem;
+      font-weight: 600;
+      letter-spacing: 0.01em;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: transform 0.25s var(--ease), background-color 0.25s var(--ease), border-color 0.25s var(--ease), box-shadow 0.25s var(--ease), color 0.25s var(--ease);
+      white-space: nowrap;
+    }
+
+    .btn svg {
+      width: 17px;
+      height: 17px;
+      flex-shrink: 0;
+    }
+
+    .btn-primary {
+      background: var(--navy);
+      color: #FFFFFF;
+      box-shadow: 0 8px 20px -8px rgba(15, 23, 42, 0.45);
+    }
+
+    .btn-primary:hover {
+      background: var(--navy-soft);
+      transform: translateY(-2px);
+      box-shadow: 0 12px 26px -10px rgba(15, 23, 42, 0.52);
+    }
+
+    .btn-primary .btn-accent-icon {
+      color: var(--gold-light);
+    }
+
+    .btn-secondary {
+      background: var(--surface);
+      color: var(--navy);
+      border-color: var(--border-strong);
+      box-shadow: var(--shadow-xs);
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--gold);
+      color: var(--gold-deep);
+      transform: translateY(-2px);
+    }
+
+    .btn-ghost-gold {
+      background: var(--gold-wash);
+      color: var(--gold-deep);
+      border-color: var(--gold-border);
+      padding: 0.52rem 0.95rem;
+      font-size: 0.83rem;
+      font-weight: 600;
+    }
+
+    .btn-ghost-gold:hover {
+      background: var(--gold);
+      color: #FFFFFF;
+      border-color: var(--gold);
+    }
+
+    /* =====================================================================
+       STICKY GLASSMORPHIC NAVBAR
+       ===================================================================== */
+    .navbar {
+      position: fixed;
+      inset: 0 0 auto 0;
+      height: var(--nav-height);
+      z-index: 1000;
+      background: rgba(248, 250, 252, 0.78);
+      backdrop-filter: blur(16px) saturate(160%);
+      -webkit-backdrop-filter: blur(16px) saturate(160%);
+      border-bottom: 1px solid rgba(15, 23, 42, 0.06);
+      transition: background-color 0.3s var(--ease), box-shadow 0.3s var(--ease), border-color 0.3s var(--ease);
+    }
+
+    .navbar.scrolled {
+      background: rgba(248, 250, 252, 0.9);
+      border-bottom-color: rgba(15, 23, 42, 0.11);
+      box-shadow: 0 8px 30px -18px rgba(15, 23, 42, 0.25);
+    }
+
+    .nav-inner {
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.5rem;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.8rem;
+      flex-shrink: 0;
+    }
+
+    .brand-monogram {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      background: var(--navy);
+      color: #FFFFFF;
+      font-family: var(--font-serif);
+      font-weight: 600;
+      font-size: 1rem;
+      letter-spacing: 0.02em;
+      display: grid;
+      place-items: center;
+      position: relative;
+      box-shadow: inset 0 0 0 1px rgba(217, 119, 6, 0.4);
+    }
+
+    .brand-monogram::after {
+      content: "";
+      position: absolute;
+      bottom: 6px;
+      right: 6px;
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: var(--gold-light);
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.15;
+    }
+
+    .brand-name {
+      font-family: var(--font-serif);
+      font-weight: 600;
+      font-size: 1.02rem;
+      color: var(--navy);
+      letter-spacing: -0.01em;
+    }
+
+    .brand-inst {
+      font-size: 0.7rem;
+      font-weight: 600;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 0.35rem;
+      list-style: none;
+    }
+
+    .nav-links a {
+      position: relative;
+      padding: 0.5rem 0.82rem;
+      font-size: 0.88rem;
+      font-weight: 500;
+      color: var(--navy-muted);
+      border-radius: 6px;
+      transition: color 0.2s var(--ease), background-color 0.2s var(--ease);
+    }
+
+    .nav-links a::after {
+      content: "";
+      position: absolute;
+      left: 0.82rem;
+      right: 0.82rem;
+      bottom: 0.22rem;
+      height: 1.5px;
+      background: var(--gold);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 0.28s var(--ease);
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: var(--navy);
+    }
+
+    .nav-links a.active {
+      font-weight: 600;
+    }
+
+    .nav-links a:hover::after,
+    .nav-links a.active::after {
+      transform: scaleX(1);
+    }
+
+    .nav-toggle {
+      display: none;
+      width: 42px;
+      height: 42px;
+      border-radius: 8px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--navy);
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+    }
+
+    .mobile-menu {
+      position: fixed;
+      inset: var(--nav-height) 0 auto 0;
+      background: rgba(248, 250, 252, 0.97);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border-bottom: 1px solid var(--border-strong);
+      box-shadow: var(--shadow-md);
+      padding: 1rem 1.25rem 1.5rem;
+      display: none;
+      flex-direction: column;
+      gap: 0.25rem;
+      z-index: 999;
+    }
+
+    .mobile-menu.open {
+      display: flex;
+      animation: menuSlide 0.25s var(--ease);
+    }
+
+    @keyframes menuSlide {
+      from { opacity: 0; transform: translateY(-8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .mobile-menu a {
+      padding: 0.8rem 0.9rem;
+      font-size: 0.98rem;
+      font-weight: 500;
+      color: var(--navy);
+      border-radius: 8px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .mobile-menu a:last-child {
+      border-bottom: none;
+    }
+
+    .mobile-menu a.active {
+      color: var(--gold-deep);
+      font-weight: 600;
+      background: var(--gold-wash);
+    }
+
+    /* =====================================================================
+       SPLIT HERO SECTION
+       ===================================================================== */
+    .hero {
+      padding-top: calc(var(--nav-height) + clamp(3rem, 6vw, 5.25rem));
+      padding-bottom: clamp(3.5rem, 6vw, 5rem);
+      position: relative;
+      overflow: hidden;
+      background:
+        radial-gradient(circle at 82% 24%, rgba(217, 119, 6, 0.065), transparent 40%),
+        radial-gradient(circle at 12% 88%, rgba(15, 23, 42, 0.04), transparent 42%),
+        var(--bg);
+      border-bottom: 1px solid var(--border);
+    }
+
+    /* Subtle architectural hairline grid */
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(to right, rgba(15, 23, 42, 0.032) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(15, 23, 42, 0.032) 1px, transparent 1px);
+      background-size: 64px 64px;
+      mask-image: radial-gradient(ellipse 80% 70% at 50% 40%, #000 10%, transparent 100%);
+      -webkit-mask-image: radial-gradient(ellipse 80% 70% at 50% 40%, #000 10%, transparent 100%);
+      pointer-events: none;
+    }
+
+    .hero-grid {
+      position: relative;
+      display: grid;
+      grid-template-columns: minmax(0, 1.18fr) minmax(0, 0.82fr);
+      gap: clamp(2.5rem, 5vw, 4.5rem);
+      align-items: center;
+    }
+
+    .dept-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+      padding: 0.42rem 0.9rem;
+      border-radius: 999px;
+      background: var(--surface);
+      border: 1px solid var(--gold-border);
+      box-shadow: var(--shadow-xs);
+      font-size: 0.77rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      color: var(--navy);
+      margin-bottom: 1.35rem;
+    }
+
+    .dept-badge-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--gold);
+      box-shadow: 0 0 0 3px rgba(217, 119, 6, 0.18);
+    }
+
+    .hero-role {
+      font-family: var(--font-sans);
+      font-size: 0.95rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--gold-deep);
+      margin-bottom: 0.65rem;
+    }
+
+    .hero-name {
+      font-size: clamp(2.75rem, 5.2vw, 4.35rem);
+      font-weight: 600;
+      line-height: 1.07;
+      letter-spacing: -0.025em;
+      color: var(--navy);
+      margin-bottom: 1.15rem;
+    }
+
+    .hero-name .phd {
+      font-style: italic;
+      font-weight: 400;
+      font-size: 0.5em;
+      color: var(--text-muted);
+      letter-spacing: 0;
+      vertical-align: baseline;
+      margin-left: 0.18em;
+    }
+
+    .hero-bio {
+      font-size: clamp(1rem, 1.35vw, 1.1rem);
+      color: var(--text);
+      line-height: 1.72;
+      max-width: 570px;
+      margin-bottom: 1.9rem;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.9rem;
+      margin-bottom: 2.5rem;
+    }
+
+    .stats-strip {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1.5rem;
+      padding-top: 1.85rem;
+      border-top: 1px solid var(--border-strong);
+      max-width: 560px;
+    }
+
+    .stat-item {
+      position: relative;
+    }
+
+    .stat-item:not(:last-child)::after {
+      content: "";
+      position: absolute;
+      right: -0.75rem;
+      top: 12%;
+      bottom: 12%;
+      width: 1px;
+      background: var(--border);
+    }
+
+    .stat-value {
+      font-family: var(--font-serif);
+      font-size: clamp(1.85rem, 2.8vw, 2.4rem);
+      font-weight: 600;
+      color: var(--navy);
+      line-height: 1.05;
+      letter-spacing: -0.02em;
+      display: flex;
+      align-items: baseline;
+      gap: 0.05em;
+    }
+
+    .stat-value .stat-plus {
+      color: var(--gold);
+      font-weight: 500;
+      font-size: 0.8em;
+    }
+
+    .stat-label {
+      margin-top: 0.35rem;
+      font-size: 0.8rem;
+      font-weight: 500;
+      color: var(--text-muted);
+      line-height: 1.35;
+    }
+
+    /* Circular Portrait with Subtle Gold Ring */
+    .hero-portrait-col {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .portrait-stage {
+      position: relative;
+      width: clamp(265px, 28vw, 372px);
+      aspect-ratio: 1 / 1;
+      display: grid;
+      place-items: center;
+    }
+
+    /* Outer subtle architectural hairline orbital ring */
+    .portrait-stage::before {
+      content: "";
+      position: absolute;
+      inset: -14px;
+      border-radius: 50%;
+      border: 1px solid rgba(15, 23, 42, 0.09);
+      background: conic-gradient(from 210deg, rgba(217, 119, 6, 0.55) 0deg 95deg, transparent 95deg 360deg);
+      -webkit-mask: radial-gradient(farthest-side, transparent calc(100% - 1.5px), #000 calc(100% - 1px));
+      mask: radial-gradient(farthest-side, transparent calc(100% - 1.5px), #000 calc(100% - 1px));
+      pointer-events: none;
+    }
+
+    .portrait-ring {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      padding: 8px;
+      background: linear-gradient(145deg, rgba(217, 119, 6, 0.72), rgba(217, 119, 6, 0.22) 48%, rgba(15, 23, 42, 0.14) 100%);
+      box-shadow: 0 26px 56px -18px rgba(15, 23, 42, 0.22), 0 0 0 1px rgba(217, 119, 6, 0.12);
+    }
+
+    .portrait-inner {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      padding: 6px;
+      background: var(--bg);
+      overflow: hidden;
+    }
+
+    .portrait-img {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: center 18%;
+      background: #E2E8F0;
+    }
+
+    .portrait-caption {
+      margin-top: 1.55rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.7rem;
+      padding: 0.58rem 1.15rem;
+      border-radius: 999px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-sm);
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--navy-muted);
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .portrait-caption .sep {
+      width: 4px;
+      height: 4px;
+      border-radius: 50%;
+      background: var(--gold);
+    }
+
+    /* =====================================================================
+       ABOUT SECTION
+       ===================================================================== */
+    .about-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+      gap: clamp(2.25rem, 5vw, 4rem);
+      align-items: start;
+    }
+
+    .about-prose p {
+      font-size: 1.02rem;
+      color: var(--text);
+      margin-bottom: 1.2rem;
+      line-height: 1.78;
+    }
+
+    .about-quote {
+      margin-top: 1.75rem;
+      padding: 1.25rem 1.5rem;
+      border-left: 3px solid var(--gold);
+      background: var(--surface);
+      border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+      box-shadow: var(--shadow-xs);
+      border-top: 1px solid var(--border);
+      border-right: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .about-quote p {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 1.12rem;
+      color: var(--navy);
+      line-height: 1.6;
+      margin-bottom: 0.5rem;
+    }
+
+    .about-quote cite {
+      font-style: normal;
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--gold-deep);
+    }
+
+    .pillars-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1.1rem;
+    }
+
+    .pillar-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 1.4rem;
+      box-shadow: var(--shadow-xs);
+      transition: transform 0.28s var(--ease), box-shadow 0.28s var(--ease), border-color 0.28s var(--ease);
+    }
+
+    .pillar-card:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-sm);
+      border-color: var(--gold-border);
+    }
+
+    .pillar-icon {
+      width: 38px;
+      height: 38px;
+      border-radius: 9px;
+      background: var(--gold-wash);
+      color: var(--gold-deep);
+      display: grid;
+      place-items: center;
+      margin-bottom: 0.95rem;
+      border: 1px solid rgba(217, 119, 6, 0.16);
+    }
+
+    .pillar-icon svg {
+      width: 19px;
+      height: 19px;
+    }
+
+    .pillar-card h3 {
+      font-size: 1.08rem;
+      margin-bottom: 0.45rem;
+    }
+
+    .pillar-card p {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      line-height: 1.6;
+    }
+
+    /* =====================================================================
+       QUALIFICATIONS & VERTICAL TIMELINE
+       ===================================================================== */
+    .progression-banner {
+      background: var(--navy);
+      color: #FFFFFF;
+      border-radius: var(--radius-md);
+      padding: 1.65rem 2rem;
+      margin-bottom: 2.75rem;
+      box-shadow: var(--shadow-md);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .progression-banner::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at 95% 10%, rgba(217, 119, 6, 0.22), transparent 45%);
+      pointer-events: none;
+    }
+
+    .progression-label {
+      position: relative;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--gold-light);
+      margin-bottom: 1.15rem;
+    }
+
+    .progression-track {
+      position: relative;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1.5rem;
+    }
+
+    .progression-track::before {
+      content: "";
+      position: absolute;
+      top: 11px;
+      left: 14px;
+      right: 16%;
+      height: 1.5px;
+      background: linear-gradient(90deg, rgba(248, 250, 252, 0.28), rgba(217, 119, 6, 0.9));
+    }
+
+    .prog-step {
+      position: relative;
+      padding-top: 2rem;
+    }
+
+    .prog-step::before {
+      content: "";
+      position: absolute;
+      top: 4px;
+      left: 0;
+      width: 15px;
+      height: 15px;
+      border-radius: 50%;
+      background: var(--navy);
+      border: 2px solid #94A3B8;
+    }
+
+    .prog-step.current::before {
+      background: var(--gold);
+      border-color: #FEF3C7;
+      box-shadow: 0 0 0 4px rgba(217, 119, 6, 0.28);
+    }
+
+    .prog-step.mid::before {
+      border-color: var(--gold-light);
+    }
+
+    .prog-year {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: #CBD5E1;
+      letter-spacing: 0.04em;
+      margin-bottom: 0.2rem;
+    }
+
+    .prog-role {
+      font-family: var(--font-serif);
+      font-size: 1.18rem;
+      font-weight: 600;
+      color: #FFFFFF;
+    }
+
+    .prog-note {
+      font-size: 0.82rem;
+      color: #94A3B8;
+      margin-top: 0.2rem;
+    }
+
+    .timeline-filter {
+      display: inline-flex;
+      background: var(--bg-alt);
+      padding: 4px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      gap: 2px;
+    }
+
+    .timeline-filter button {
+      background: transparent;
+      border: none;
+      padding: 0.5rem 1rem;
+      border-radius: 7px;
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      cursor: pointer;
+      transition: background-color 0.22s var(--ease), color 0.22s var(--ease), box-shadow 0.22s var(--ease);
+    }
+
+    .timeline-filter button:hover {
+      color: var(--navy);
+    }
+
+    .timeline-filter button.active {
+      background: var(--surface);
+      color: var(--navy);
+      box-shadow: var(--shadow-xs);
+    }
+
+    .timeline {
+      position: relative;
+      max-width: 900px;
+      padding-left: 2.5rem;
+    }
+
+    .timeline::before {
+      content: "";
+      position: absolute;
+      left: 9px;
+      top: 10px;
+      bottom: 10px;
+      width: 2px;
+      background: linear-gradient(180deg, var(--gold) 0%, rgba(15, 23, 42, 0.16) 55%, rgba(15, 23, 42, 0.08) 100%);
+    }
+
+    .timeline-item {
+      position: relative;
+      padding-bottom: 1.85rem;
+    }
+
+    .timeline-item:last-child {
+      padding-bottom: 0;
+    }
+
+    .timeline-item.hidden {
+      display: none;
+    }
+
+    .timeline-dot {
+      position: absolute;
+      left: -2.5rem;
+      top: 1.35rem;
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      background: var(--surface);
+      border: 2px solid var(--navy);
+      display: grid;
+      place-items: center;
+      z-index: 2;
+      transition: transform 0.25s var(--ease);
+    }
+
+    .timeline-item[data-highlight="true"] .timeline-dot {
+      border-color: var(--gold);
+      background: var(--gold-soft);
+    }
+
+    .timeline-item[data-highlight="true"] .timeline-dot::after {
+      content: "";
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--gold);
+    }
+
+    .timeline-item[data-category="education"] .timeline-dot {
+      border-color: #475569;
+    }
+
+    .timeline-item[data-category="education"] .timeline-dot::after {
+      content: "";
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--navy);
+    }
+
+    .timeline-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 1.45rem 1.7rem;
+      box-shadow: var(--shadow-xs);
+      transition: border-color 0.25s var(--ease), box-shadow 0.25s var(--ease), transform 0.25s var(--ease);
+    }
+
+    .timeline-item:hover .timeline-card {
+      border-color: var(--gold-border);
+      box-shadow: var(--shadow-sm);
+      transform: translateX(4px);
+    }
+
+    .timeline-item:hover .timeline-dot {
+      transform: scale(1.12);
+    }
+
+    .timeline-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.6rem 0.9rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .tl-period {
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      color: var(--gold-deep);
+    }
+
+    .tl-chip {
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 0.2rem 0.58rem;
+      border-radius: 999px;
+      background: var(--bg-alt);
+      color: var(--navy-muted);
+      border: 1px solid var(--border);
+    }
+
+    .tl-chip--gold {
+      background: var(--gold-wash);
+      color: var(--gold-deep);
+      border-color: var(--gold-border);
+    }
+
+    .tl-chip--navy {
+      background: rgba(15, 23, 42, 0.06);
+      color: var(--navy);
+      border-color: rgba(15, 23, 42, 0.12);
+    }
+
+    .timeline-card h3 {
+      font-size: 1.24rem;
+      margin-bottom: 0.28rem;
+    }
+
+    .tl-org {
+      font-size: 0.93rem;
+      font-weight: 600;
+      color: var(--navy-muted);
+      margin-bottom: 0.55rem;
+    }
+
+    .timeline-card p {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      line-height: 1.62;
+    }
+
+    /* Credentials Strip */
+    .credentials-strip {
+      margin-top: 3rem;
+      padding: 1.25rem 1.6rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem 2rem;
+    }
+
+    .cred-label {
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+    }
+
+    .cred-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.65rem 1.5rem;
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--navy);
+    }
+
+    .cred-list span {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+    }
+
+    .cred-list span::before {
+      content: "";
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: var(--gold);
+    }
+
+    /* =====================================================================
+       PUBLICATIONS & INTERACTIVE RESEARCH FILTER
+       ===================================================================== */
+    .pub-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem 1.5rem;
+      margin-bottom: 2rem;
+      padding-bottom: 1.25rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .filter-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+    }
+
+    .filter-tab {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.48rem;
+      padding: 0.56rem 1.05rem;
+      border-radius: 999px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--navy-muted);
+      font-size: 0.86rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.22s var(--ease);
+    }
+
+    .filter-tab:hover {
+      border-color: var(--gold);
+      color: var(--navy);
+    }
+
+    .filter-tab.active {
+      background: var(--navy);
+      color: #FFFFFF;
+      border-color: var(--navy);
+      box-shadow: 0 6px 16px -6px rgba(15, 23, 42, 0.35);
+    }
+
+    .tab-count {
+      font-size: 0.74rem;
+      font-weight: 700;
+      padding: 0.1rem 0.46rem;
+      border-radius: 999px;
+      background: var(--bg-alt);
+      color: var(--text-muted);
+    }
+
+    .filter-tab.active .tab-count {
+      background: rgba(217, 119, 6, 0.26);
+      color: #FDE68A;
+    }
+
+    .pub-search-wrap {
+      position: relative;
+      min-width: 240px;
+      flex: 0 1 280px;
+    }
+
+    .pub-search-wrap svg {
+      position: absolute;
+      left: 0.85rem;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 16px;
+      height: 16px;
+      color: var(--text-subtle);
+      pointer-events: none;
+    }
+
+    .pub-search {
+      width: 100%;
+      padding: 0.58rem 0.9rem 0.58rem 2.4rem;
+      border-radius: 999px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      font-size: 0.86rem;
+      color: var(--navy);
+      transition: border-color 0.2s var(--ease), box-shadow 0.2s var(--ease);
+    }
+
+    .pub-search::placeholder {
+      color: var(--text-subtle);
+    }
+
+    .pub-search:focus {
+      outline: none;
+      border-color: var(--gold);
+      box-shadow: 0 0 0 3px rgba(217, 119, 6, 0.14);
+    }
+
+    .pub-list {
+      display: grid;
+      gap: 1.15rem;
+    }
+
+    .pub-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 1.6rem 1.85rem;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: 1.25rem 2rem;
+      align-items: center;
+      box-shadow: var(--shadow-xs);
+      transition: transform 0.25s var(--ease), border-color 0.25s var(--ease), box-shadow 0.25s var(--ease);
+      animation: cardFadeIn 0.35s var(--ease);
+    }
+
+    @keyframes cardFadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .pub-card:hover {
+      border-color: var(--gold-border);
+      box-shadow: var(--shadow-sm);
+      transform: translateY(-2px);
+    }
+
+    .pub-badges {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.5rem;
+      margin-bottom: 0.65rem;
+    }
+
+    .pub-type {
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      padding: 0.24rem 0.62rem;
+      border-radius: 5px;
+    }
+
+    .pub-type--journal {
+      background: rgba(15, 23, 42, 0.07);
+      color: var(--navy);
+    }
+
+    .pub-type--conference {
+      background: #EFF6FF;
+      color: #1E40AF;
+    }
+
+    .pub-type--patent {
+      background: var(--gold-soft);
+      color: var(--gold-deep);
+    }
+
+    .pub-index {
+      font-size: 0.74rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      padding: 0.2rem 0.55rem;
+      border-radius: 5px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+    }
+
+    .pub-year {
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--gold-deep);
+      margin-left: auto;
+    }
+
+    .pub-title {
+      font-family: var(--font-serif);
+      font-size: 1.24rem;
+      font-weight: 600;
+      color: var(--navy);
+      line-height: 1.32;
+      margin-bottom: 0.45rem;
+      cursor: pointer;
+      transition: color 0.2s var(--ease);
+    }
+
+    .pub-title:hover {
+      color: var(--gold-deep);
+    }
+
+    .pub-authors {
+      font-size: 0.9rem;
+      color: var(--text);
+      margin-bottom: 0.32rem;
+    }
+
+    .pub-authors strong {
+      color: var(--navy);
+      text-decoration: underline;
+      text-decoration-color: rgba(217, 119, 6, 0.55);
+      text-underline-offset: 3px;
+    }
+
+    .pub-venue {
+      font-size: 0.86rem;
+      color: var(--text-muted);
+    }
+
+    .pub-venue em {
+      color: var(--navy-muted);
+      font-style: italic;
+    }
+
+    .pub-id {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.78rem;
+      color: var(--navy-muted);
+      background: var(--bg-alt);
+      padding: 0.14rem 0.46rem;
+      border-radius: 4px;
+      margin-left: 0.35rem;
+    }
+
+    .pub-actions {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 0.5rem;
+    }
+
+    .pub-empty {
+      text-align: center;
+      padding: 3rem 1.5rem;
+      background: var(--surface);
+      border: 1px dashed var(--border-strong);
+      border-radius: var(--radius-md);
+      color: var(--text-muted);
+    }
+
+    .pub-note {
+      margin-top: 1.2rem;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .pub-note::before {
+      content: "";
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--gold);
+      flex-shrink: 0;
+    }
+
+    /* =====================================================================
+       FUNDED PROJECTS SECTION
+       ===================================================================== */
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1.35rem;
+    }
+
+    .project-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 1.7rem;
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow-xs);
+      transition: transform 0.28s var(--ease), box-shadow 0.28s var(--ease), border-color 0.28s var(--ease);
+    }
+
+    .project-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-sm);
+      border-color: var(--gold-border);
+    }
+
+    .project-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      margin-bottom: 1.05rem;
+    }
+
+    .project-agency {
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--gold-deep);
+    }
+
+    .project-status {
+      font-size: 0.7rem;
+      font-weight: 700;
+      padding: 0.22rem 0.58rem;
+      border-radius: 999px;
+      background: #ECFDF5;
+      color: #065F46;
+      border: 1px solid rgba(5, 150, 105, 0.2);
+    }
+
+    .project-status--completed {
+      background: var(--bg-alt);
+      color: var(--navy-muted);
+      border-color: var(--border);
+    }
+
+    .project-card h3 {
+      font-size: 1.2rem;
+      margin-bottom: 0.65rem;
+      line-height: 1.3;
+    }
+
+    .project-card p {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      line-height: 1.62;
+      flex: 1;
+      margin-bottom: 1.35rem;
+    }
+
+    .project-footer {
+      padding-top: 1rem;
+      border-top: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      font-size: 0.82rem;
+    }
+
+    .project-grant {
+      font-family: var(--font-serif);
+      font-size: 1.08rem;
+      font-weight: 600;
+      color: var(--navy);
+    }
+
+    .project-tenure {
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+
+    /* =====================================================================
+       TEACHING & MENTORSHIP
+       ===================================================================== */
+    .teaching-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.22fr) minmax(0, 0.78fr);
+      gap: clamp(2rem, 4vw, 3.25rem);
+      align-items: start;
+    }
+
+    .course-table {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      box-shadow: var(--shadow-xs);
+    }
+
+    .course-row {
+      display: grid;
+      grid-template-columns: 96px minmax(0, 1fr) auto;
+      gap: 1rem 1.25rem;
+      align-items: center;
+      padding: 1.15rem 1.5rem;
+      border-bottom: 1px solid var(--border);
+      transition: background-color 0.2s var(--ease);
+    }
+
+    .course-row:last-child {
+      border-bottom: none;
+    }
+
+    .course-row:hover {
+      background: #FAFCFF;
+    }
+
+    .course-code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--gold-deep);
+      background: var(--gold-wash);
+      border: 1px solid rgba(217, 119, 6, 0.2);
+      padding: 0.25rem 0.55rem;
+      border-radius: 6px;
+      text-align: center;
+    }
+
+    .course-name {
+      font-family: var(--font-serif);
+      font-size: 1.08rem;
+      font-weight: 600;
+      color: var(--navy);
+      margin-bottom: 0.15rem;
+    }
+
+    .course-desc {
+      font-size: 0.84rem;
+      color: var(--text-muted);
+    }
+
+    .course-level {
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--navy-muted);
+      padding: 0.22rem 0.6rem;
+      border-radius: 999px;
+      background: var(--bg-alt);
+      white-space: nowrap;
+    }
+
+    .mentorship-panel {
+      background: var(--navy);
+      color: #E2E8F0;
+      border-radius: var(--radius-md);
+      padding: 2rem;
+      box-shadow: var(--shadow-md);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .mentorship-panel::after {
+      content: "";
+      position: absolute;
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(217, 119, 6, 0.18), transparent 70%);
+      bottom: -60px;
+      right: -50px;
+      pointer-events: none;
+    }
+
+    .mentorship-panel h3 {
+      color: #FFFFFF;
+      font-size: 1.45rem;
+      margin-bottom: 0.65rem;
+    }
+
+    .mentorship-panel > p {
+      font-size: 0.92rem;
+      color: #CBD5E1;
+      line-height: 1.65;
+      margin-bottom: 1.6rem;
+    }
+
+    .mentor-stats {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1.15rem;
+      position: relative;
+      z-index: 1;
+    }
+
+    .mentor-stat {
+      padding: 1rem;
+      border-radius: 10px;
+      background: rgba(255, 255, 255, 0.045);
+      border: 1px solid rgba(255, 255, 255, 0.09);
+    }
+
+    .mentor-num {
+      font-family: var(--font-serif);
+      font-size: 1.65rem;
+      font-weight: 600;
+      color: var(--gold-light);
+      line-height: 1.1;
+    }
+
+    .mentor-label {
+      font-size: 0.78rem;
+      color: #CBD5E1;
+      margin-top: 0.3rem;
+    }
+
+    /* =====================================================================
+       CONTACT SECTION
+       ===================================================================== */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+      gap: clamp(2rem, 5vw, 4rem);
+      align-items: start;
+    }
+
+    .contact-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 2rem;
+      box-shadow: var(--shadow-xs);
+    }
+
+    .contact-item {
+      display: flex;
+      gap: 1rem;
+      padding: 1.1rem 0;
+      border-bottom: 1px solid var(--border);
+      align-items: flex-start;
+    }
+
+    .contact-item:first-child {
+      padding-top: 0;
+    }
+
+    .contact-item:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .contact-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      background: var(--gold-wash);
+      color: var(--gold-deep);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      border: 1px solid rgba(217, 119, 6, 0.16);
+    }
+
+    .contact-icon svg {
+      width: 18px;
+      height: 18px;
+    }
+
+    .contact-item-label {
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-bottom: 0.2rem;
+    }
+
+    .contact-item-val {
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: var(--navy);
+      line-height: 1.48;
+      word-break: break-word;
+    }
+
+    .copy-inline-btn {
+      margin-top: 0.45rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--gold-deep);
+      background: transparent;
+      border: none;
+      cursor: pointer;
+      padding: 0;
+    }
+
+    .copy-inline-btn:hover {
+      text-decoration: underline;
+    }
+
+    .inquiry-form {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 2.1rem;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1.1rem;
+    }
+
+    .form-group {
+      margin-bottom: 1.15rem;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--navy);
+      margin-bottom: 0.42rem;
+    }
+
+    .form-control {
+      width: 100%;
+      padding: 0.74rem 0.95rem;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-strong);
+      background: var(--bg);
+      color: var(--navy);
+      font-size: 0.93rem;
+      transition: border-color 0.2s var(--ease), box-shadow 0.2s var(--ease), background-color 0.2s var(--ease);
+    }
+
+    .form-control:focus {
+      outline: none;
+      background: var(--surface);
+      border-color: var(--gold);
+      box-shadow: 0 0 0 3px rgba(217, 119, 6, 0.14);
+    }
+
+    textarea.form-control {
+      min-height: 120px;
+      resize: vertical;
+    }
+
+    .form-feedback {
+      margin-top: 1rem;
+      padding: 0.85rem 1rem;
+      border-radius: var(--radius-sm);
+      font-size: 0.88rem;
+      font-weight: 500;
+      display: none;
+    }
+
+    .form-feedback.show {
+      display: block;
+      animation: cardFadeIn 0.28s var(--ease);
+    }
+
+    .form-feedback--success {
+      background: #ECFDF5;
+      color: #065F46;
+      border: 1px solid rgba(5, 150, 105, 0.25);
+    }
+
+    .form-feedback--error {
+      background: #FEF2F2;
+      color: #991B1B;
+      border: 1px solid rgba(220, 38, 38, 0.25);
+    }
+
+    /* =====================================================================
+       DARK NAVY FOOTER
+       ===================================================================== */
+    .footer {
+      background: var(--navy);
+      color: #CBD5E1;
+      padding: 4.25rem 0 2.25rem;
+      position: relative;
+      border-top: 3px solid var(--gold);
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.72fr) minmax(0, 1.25fr);
+      gap: 2.5rem 3rem;
+      padding-bottom: 3rem;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.09);
+    }
+
+    .footer-brand-name {
+      font-family: var(--font-serif);
+      font-size: 1.5rem;
+      font-weight: 600;
+      color: #FFFFFF;
+      margin-bottom: 0.4rem;
+    }
+
+    .footer-brand-role {
+      font-size: 0.82rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--gold-light);
+      margin-bottom: 1rem;
+    }
+
+    .footer-bio {
+      font-size: 0.9rem;
+      color: #94A3B8;
+      line-height: 1.68;
+      max-width: 390px;
+      margin-bottom: 1.5rem;
+    }
+
+    .academic-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.65rem;
+    }
+
+    .academic-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.52rem 0.9rem;
+      border-radius: 8px;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.11);
+      color: #F1F5F9;
+      font-size: 0.82rem;
+      font-weight: 600;
+      transition: all 0.24s var(--ease);
+    }
+
+    .academic-link svg {
+      width: 15px;
+      height: 15px;
+      color: var(--gold-light);
+      flex-shrink: 0;
+    }
+
+    .academic-link:hover {
+      background: var(--gold);
+      border-color: var(--gold);
+      color: #FFFFFF;
+      transform: translateY(-2px);
+    }
+
+    .academic-link:hover svg {
+      color: #FFFFFF;
+    }
+
+    .footer-heading {
+      font-family: var(--font-sans);
+      font-size: 0.76rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #FFFFFF;
+      margin-bottom: 1.15rem;
+    }
+
+    .footer-nav {
+      list-style: none;
+      display: grid;
+      gap: 0.6rem;
+    }
+
+    .footer-nav a {
+      font-size: 0.9rem;
+      color: #94A3B8;
+      transition: color 0.2s var(--ease), transform 0.2s var(--ease);
+      display: inline-block;
+    }
+
+    .footer-nav a:hover {
+      color: var(--gold-light);
+      transform: translateX(3px);
+    }
+
+    .footer-address {
+      font-style: normal;
+      font-size: 0.9rem;
+      color: #CBD5E1;
+      line-height: 1.72;
+    }
+
+    .footer-address strong {
+      display: block;
+      color: #FFFFFF;
+      font-weight: 600;
+      margin-bottom: 0.35rem;
+    }
+
+    .footer-bottom {
+      padding-top: 1.85rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem 2rem;
+    }
+
+    .footer-copy {
+      font-size: 0.84rem;
+      color: #94A3B8;
+    }
+
+    .footer-credit {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      padding: 0.56rem 1.15rem;
+      border-radius: 999px;
+      background: rgba(217, 119, 6, 0.12);
+      border: 1px solid rgba(217, 119, 6, 0.45);
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: #FEF3C7;
+      letter-spacing: 0.02em;
+    }
+
+    .footer-credit-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--gold-light);
+      box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.22);
+    }
+
+    /* =====================================================================
+       CITATION MODAL
+       ===================================================================== */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.62);
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
+      z-index: 2000;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 1.25rem;
+      opacity: 0;
+      transition: opacity 0.25s var(--ease);
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+      opacity: 1;
+    }
+
+    .modal-dialog {
+      background: var(--surface);
+      width: min(100%, 680px);
+      max-height: 90vh;
+      overflow-y: auto;
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-lg);
+      border: 1px solid var(--border);
+      transform: translateY(16px) scale(0.98);
+      transition: transform 0.28s var(--ease);
+    }
+
+    .modal-backdrop.open .modal-dialog {
+      transform: translateY(0) scale(1);
+    }
+
+    .modal-header {
+      padding: 1.65rem 1.85rem 1.25rem;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .modal-close {
+      width: 36px;
+      height: 36px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--navy);
+      cursor: pointer;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      transition: all 0.2s var(--ease);
+    }
+
+    .modal-close:hover {
+      background: var(--navy);
+      color: #FFFFFF;
+      border-color: var(--navy);
+    }
+
+    .modal-body {
+      padding: 1.5rem 1.85rem 1.85rem;
+    }
+
+    .modal-title {
+      font-family: var(--font-serif);
+      font-size: 1.38rem;
+      font-weight: 600;
+      color: var(--navy);
+      line-height: 1.32;
+      margin-top: 0.45rem;
+    }
+
+    .modal-abstract {
+      font-size: 0.92rem;
+      color: var(--text);
+      line-height: 1.68;
+      margin-bottom: 1.35rem;
+      padding: 1rem 1.15rem;
+      background: var(--bg);
+      border-left: 2.5px solid var(--gold);
+      border-radius: 0 8px 8px 0;
+    }
+
+    .cite-tabs {
+      display: inline-flex;
+      gap: 0.25rem;
+      padding: 4px;
+      border-radius: 9px;
+      background: var(--bg-alt);
+      border: 1px solid var(--border);
+      margin-bottom: 0.9rem;
+    }
+
+    .cite-tab {
+      padding: 0.4rem 0.9rem;
+      border-radius: 6px;
+      border: none;
+      background: transparent;
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      cursor: pointer;
+      transition: all 0.2s var(--ease);
+    }
+
+    .cite-tab.active {
+      background: var(--surface);
+      color: var(--navy);
+      box-shadow: var(--shadow-xs);
+    }
+
+    .citation-box {
+      background: #0F172A;
+      color: #E2E8F0;
+      border-radius: var(--radius-sm);
+      padding: 1.1rem 1.2rem;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.82rem;
+      line-height: 1.65;
+      white-space: pre-wrap;
+      word-break: break-word;
+      margin-bottom: 1.2rem;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .modal-footer-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+
+    .copy-status {
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: #047857;
+      opacity: 0;
+      transition: opacity 0.2s var(--ease);
+    }
+
+    .copy-status.show {
+      opacity: 1;
+    }
+
+    /* Toast Notification */
+    .toast {
+      position: fixed;
+      bottom: 1.5rem;
+      right: 1.5rem;
+      background: var(--navy);
+      color: #FFFFFF;
+      padding: 0.82rem 1.2rem;
+      border-radius: 10px;
+      font-size: 0.88rem;
+      font-weight: 500;
+      box-shadow: var(--shadow-lg);
+      border-left: 3px solid var(--gold);
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      z-index: 3000;
+      opacity: 0;
+      transform: translateY(16px);
+      pointer-events: none;
+      transition: all 0.28s var(--ease);
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Scroll Reveal Animations */
+    .reveal {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.65s var(--ease), transform 0.65s var(--ease);
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .reveal { opacity: 1; transform: none; transition: none; }
+      *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+    }
+
+    /* =====================================================================
+       RESPONSIVE BREAKPOINTS
+       ===================================================================== */
+    @media (max-width: 1024px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+
+      .hero-portrait-col {
+        order: -1;
+      }
+
+      .hero-bio,
+      .stats-strip {
+        margin-inline: auto;
+      }
+
+      .hero-actions {
+        justify-content: center;
+      }
+
+      .about-grid,
+      .teaching-grid,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .projects-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    @media (max-width: 860px) {
+      .nav-links {
+        display: none;
+      }
+
+      .nav-toggle {
+        display: inline-flex;
+      }
+
+      .pub-card {
+        grid-template-columns: 1fr;
+      }
+
+      .pub-actions {
+        flex-direction: row;
+        justify-content: flex-start;
+      }
+
+      .progression-track {
+        grid-template-columns: 1fr;
+        gap: 1.1rem;
+      }
+
+      .progression-track::before {
+        top: 10px;
+        bottom: 18px;
+        left: 7px;
+        right: auto;
+        width: 1.5px;
+        height: auto;
+        background: linear-gradient(180deg, rgba(248, 250, 252, 0.28), rgba(217, 119, 6, 0.9));
+      }
+
+      .prog-step {
+        padding-top: 0;
+        padding-left: 2rem;
+      }
+
+      .prog-step::before {
+        top: 4px;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .container {
+        width: min(100% - 1.75rem, var(--container));
+      }
+
+      .pillars-grid,
+      .projects-grid,
+      .form-row,
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .course-row {
+        grid-template-columns: 1fr;
+        gap: 0.45rem;
+      }
+
+      .course-code,
+      .course-level {
+        justify-self: start;
+      }
+
+      .stats-strip {
+        gap: 0.85rem;
+      }
+
+      .stat-item:not(:last-child)::after {
+        display: none;
+      }
+
+      .timeline {
+        padding-left: 1.9rem;
+      }
+
+      .timeline-dot {
+        left: -1.9rem;
+        width: 18px;
+        height: 18px;
+      }
+
+      .timeline-card,
+      .pub-card,
+      .inquiry-form,
+      .contact-card {
+        padding: 1.25rem;
+      }
+
+      .footer-bottom {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+      }
+
+      .pub-search-wrap {
+        flex: 1 1 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- =====================================================================
+       STICKY GLASSMORPHIC NAVBAR
+       ===================================================================== -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Dr. Arvind Kulkarni — Home">
+        <span class="brand-monogram" aria-hidden="true">AK</span>
+        <span class="brand-text">
+          <span class="brand-name">Dr. Arvind Kulkarni</span>
+          <span class="brand-inst">DYPCOEI · Pune</span>
+        </span>
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#about">About</a></li>
+          <li><a href="#qualifications">Qualifications</a></li>
+          <li><a href="#publications">Publications</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#teaching">Teaching</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobileMenu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="4" y1="7" x2="20" y2="7"></line>
+          <line x1="4" y1="12" x2="20" y2="12"></line>
+          <line x1="4" y1="17" x2="20" y2="17"></line>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <nav class="mobile-menu" id="mobileMenu" aria-label="Mobile Navigation">
+    <a href="#about">About</a>
+    <a href="#qualifications">Qualifications</a>
+    <a href="#publications">Publications</a>
+    <a href="#projects">Projects</a>
+    <a href="#teaching">Teaching</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <main id="top">
+    <!-- =====================================================================
+         SPLIT HERO SECTION
+         ===================================================================== -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="dept-badge">
+            <span class="dept-badge-dot" aria-hidden="true"></span>
+            <span>Department of Computer Engineering &middot; DYPCOEI</span>
+          </div>
+
+          <p class="hero-role">Professor &amp; Head of Department</p>
+
+          <h1 class="hero-name">
+            Dr. Arvind Kulkarni<span class="phd">Ph.D.</span>
+          </h1>
+
+          <p class="hero-bio">
+            Academic leader, researcher, and mentor at <strong>Dr. D. Y. Patil College of Engineering and Innovation</strong>, Varale, Pune. Advancing applied research in Edge AI, IoT security, and resilient distributed systems while shaping industry-ready engineering graduates.
+          </p>
+
+          <div class="hero-actions">
+            <button type="button" class="btn btn-primary" id="downloadCvBtn">
+              <svg class="btn-accent-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                <polyline points="7 10 12 15 17 10"/>
+                <line x1="12" y1="15" x2="12" y2="3"/>
+              </svg>
+              Download CV
+            </button>
+            <a href="#publications" class="btn btn-secondary">
+              Explore Research
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"/>
+                <polyline points="12 5 19 12 12 19"/>
+              </svg>
+            </a>
+          </div>
+
+          <div class="stats-strip" aria-label="Academic Impact Metrics">
+            <div class="stat-item">
+              <div class="stat-value tabular">
+                <span class="counter" data-target="15">0</span><span class="stat-plus">+</span>
+              </div>
+              <div class="stat-label">Years of Academic Experience</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-value tabular">
+                <span class="counter" data-target="42">0</span><span class="stat-plus">+</span>
+              </div>
+              <div class="stat-label">Research Papers Published</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-value tabular">
+                <span class="counter" data-target="6" data-pad="true">00</span>
+              </div>
+              <div class="stat-label">Patents Filed &amp; Granted</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-portrait-col">
+          <div class="portrait-stage">
+            <div class="portrait-ring">
+              <div class="portrait-inner">
+                <img
+                  class="portrait-img"
+                  src="data:image/jpeg;base64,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"
+                  alt="Portrait of Dr. Arvind Kulkarni, Professor and Head of Department at DYPCOEI Pune"
+                  width="640"
+                  height="640"
+                >
+              </div>
+            </div>
+          </div>
+          <div class="portrait-caption">
+            <span>SPPU Approved PG Guide</span>
+            <span class="sep" aria-hidden="true"></span>
+            <span>DYPCOEI Incubation Mentor</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         ABOUT SECTION
+         ===================================================================== -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Academic Profile</span>
+          <h2 class="section-title">Bridging Foundational Research &amp; Engineering Innovation</h2>
+          <p class="section-subtitle">
+            Over fifteen years dedicated to outcome-based technical education, institutional growth, and translational systems research in Pune's engineering ecosystem.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-prose reveal">
+            <p>
+              Joining Dr. D. Y. Patil College of Engineering and Innovation (DYPCOEI) as an Assistant Professor in 2013 and progressing to Professor &amp; Head of the Department of Computer Engineering, Dr. Arvind Kulkarni has guided departmental accreditation, research laboratory modernization, and industry-academia partnerships under Savitribai Phule Pune University (SPPU).
+            </p>
+            <p>
+              His laboratory focuses on lightweight intelligence for constrained environments—spanning federated intrusion detection, TinyML quantization for industrial telemetry, and energy-efficient IoT protocols. Beyond scholarly publishing in IEEE and Scopus venues, he actively mentors student-led ventures inside the <strong>DYPCOEI Incubation Center</strong> toward patenting and prototype commercialization.
+            </p>
+
+            <blockquote class="about-quote">
+              <p>&ldquo;Engineering education reaches its highest purpose when classroom rigor translates into verifiable research, ethical design, and deployable solutions for society.&rdquo;</p>
+              <cite>Academic Philosophy &middot; DYPCOEI</cite>
+            </blockquote>
+          </div>
+
+          <div class="pillars-grid reveal">
+            <article class="pillar-card">
+              <div class="pillar-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="4" y="4" width="16" height="16" rx="2"/>
+                  <rect x="9" y="9" width="6" height="6"/>
+                  <path d="M9 2v2M15 2v2M9 20v2M15 20v2M2 9h2M2 15h2M20 9h2M20 15h2"/>
+                </svg>
+              </div>
+              <h3>Edge AI &amp; TinyML</h3>
+              <p>On-device inference, model pruning, and quantization for ultra-low-power industrial microcontrollers.</p>
+            </article>
+
+            <article class="pillar-card">
+              <div class="pillar-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                  <path d="m9 12 2 2 4-4"/>
+                </svg>
+              </div>
+              <h3>IoT &amp; Cyber Resilience</h3>
+              <p>Federated intrusion detection and lightweight post-quantum key exchange for smart infrastructure.</p>
+            </article>
+
+            <article class="pillar-card">
+              <div class="pillar-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+                  <path d="M6 12v5c3 3 9 3 12 0v-5"/>
+                </svg>
+              </div>
+              <h3>Academic Governance</h3>
+              <p>Outcome-based education (OBE), NBA/NAAC documentation leadership, and curriculum enrichment.</p>
+            </article>
+
+            <article class="pillar-card">
+              <div class="pillar-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.2 1 2v.3h6v-.3c0-.8.4-1.5 1-2A7 7 0 0 0 12 2z"/>
+                </svg>
+              </div>
+              <h3>Patents &amp; Incubation</h3>
+              <p>Translating undergraduate and postgraduate capstone projects into filed patents and startups.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         QUALIFICATIONS & CAREER TIMELINE
+         ===================================================================== -->
+    <section class="section section--alt" id="qualifications">
+      <div class="container">
+        <div class="section-header section-header--split reveal">
+          <div>
+            <span class="eyebrow">Qualifications &amp; Trajectory</span>
+            <h2 class="section-title">Education &amp; DYPCOEI Leadership Journey</h2>
+            <p class="section-subtitle">
+              Consistent institutional progression from Assistant Professor to Head of Department, anchored by doctoral training at Savitribai Phule Pune University.
+            </p>
+          </div>
+
+          <div class="timeline-filter" role="tablist" aria-label="Filter timeline entries">
+            <button type="button" class="active" role="tab" aria-selected="true" data-tl-filter="all">All</button>
+            <button type="button" role="tab" aria-selected="false" data-tl-filter="experience">Experience</button>
+            <button type="button" role="tab" aria-selected="false" data-tl-filter="education">Education</button>
+          </div>
+        </div>
+
+        <!-- Visual Progression Callout at DYPCOEI -->
+        <div class="progression-banner reveal" aria-label="Career progression at DYPCOEI">
+          <div class="progression-label">Institutional Progression &middot; DYPCOEI, Varale, Pune</div>
+          <div class="progression-track">
+            <div class="prog-step">
+              <div class="prog-year tabular">2013 &ndash; 2018</div>
+              <div class="prog-role">Assistant Professor</div>
+              <div class="prog-note">Core teaching, labs &amp; UG project mentoring</div>
+            </div>
+            <div class="prog-step mid">
+              <div class="prog-year tabular">2018 &ndash; 2022</div>
+              <div class="prog-role">Associate Professor</div>
+              <div class="prog-note">R&amp;D Coordinator &amp; Incubation Lead</div>
+            </div>
+            <div class="prog-step current">
+              <div class="prog-year tabular">2022 &ndash; Present</div>
+              <div class="prog-role">Professor &amp; HOD</div>
+              <div class="prog-note">Department of Computer Engineering</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Vertical Timeline -->
+        <div class="timeline" id="timeline">
+          <article class="timeline-item reveal" data-category="experience" data-highlight="true">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="timeline-card">
+              <div class="timeline-meta">
+                <span class="tl-period tabular">2022 &ndash; Present</span>
+                <span class="tl-chip tl-chip--gold">Current Role</span>
+                <span class="tl-chip tl-chip--navy">DYPCOEI</span>
+              </div>
+              <h3>Professor &amp; Head of Department (HOD)</h3>
+              <div class="tl-org">Department of Computer Engineering &middot; Dr. D. Y. Patil College of Engineering and Innovation, Pune</div>
+              <p>Leading academic strategy, 28+ faculty members, NBA/NAAC accreditation readiness, industry MoUs, and the departmental Edge AI &amp; IoT Research Lab. Spearheaded student patent filings and startup pre-incubation with the DYPCOEI Incubation Center.</p>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal" data-category="experience" data-highlight="true">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="timeline-card">
+              <div class="timeline-meta">
+                <span class="tl-period tabular">2018 &ndash; 2022</span>
+                <span class="tl-chip tl-chip--navy">DYPCOEI</span>
+                <span class="tl-chip">R&amp;D Coordinator</span>
+              </div>
+              <h3>Associate Professor &amp; R&amp;D Coordinator</h3>
+              <div class="tl-org">Dr. D. Y. Patil College of Engineering and Innovation, Varale, Pune</div>
+              <p>Directed institutional research grants, organized IEEE-sponsored faculty development programs (FDPs) and national hackathons, and doubled annual Scopus/IEEE indexed publications across the department.</p>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal" data-category="education" data-highlight="false">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="timeline-card">
+              <div class="timeline-meta">
+                <span class="tl-period tabular">2017</span>
+                <span class="tl-chip">Doctorate</span>
+              </div>
+              <h3>Ph.D. in Computer Engineering</h3>
+              <div class="tl-org">Savitribai Phule Pune University (SPPU), Pune</div>
+              <p>Doctoral dissertation: <em>&ldquo;Energy-Efficient Distributed Intrusion Detection Architectures for Resource-Constrained Industrial IoT Networks.&rdquo;</em> Awarded with commendations from external examiners.</p>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal" data-category="experience" data-highlight="true">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="timeline-card">
+              <div class="timeline-meta">
+                <span class="tl-period tabular">2013 &ndash; 2018</span>
+                <span class="tl-chip tl-chip--navy">DYPCOEI</span>
+              </div>
+              <h3>Assistant Professor</h3>
+              <div class="tl-org">Department of Computer Engineering &middot; Dr. D. Y. Patil College of Engineering and Innovation, Pune</div>
+              <p>Joined DYPCOEI as a founding faculty member in Computer Networks and Systems. Established the Open-Source Linux &amp; Embedded Systems laboratory and mentored 25+ undergraduate capstone projects.</p>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal" data-category="experience" data-highlight="false">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="timeline-card">
+              <div class="timeline-meta">
+                <span class="tl-period tabular">2011 &ndash; 2013</span>
+                <span class="tl-chip">Early Career</span>
+              </div>
+              <h3>Assistant Professor</h3>
+              <div class="tl-org">Department of Information Technology &middot; SPPU Affiliated Engineering Institute, Pune</div>
+              <p>Delivered undergraduate lectures in Data Structures, Computer Architecture, and Operating Systems while coordinating university practical examinations and student coding clubs.</p>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal" data-category="education" data-highlight="false">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="timeline-card">
+              <div class="timeline-meta">
+                <span class="tl-period tabular">2011</span>
+                <span class="tl-chip">Postgraduate</span>
+              </div>
+              <h3>M.E. in Computer Engineering</h3>
+              <div class="tl-org">College of Engineering, Pune (COEP)</div>
+              <p>Graduated with First Class with Distinction. Focused specialization in Distributed Computing, Network Security, and Embedded Systems.</p>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal" data-category="education" data-highlight="false">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="timeline-card">
+              <div class="timeline-meta">
+                <span class="tl-period tabular">2009</span>
+                <span class="tl-chip">Undergraduate</span>
+              </div>
+              <h3>B.E. in Computer Engineering</h3>
+              <div class="tl-org">University of Pune (now SPPU)</div>
+              <p>First Class with Distinction. Departmental topper in Algorithms &amp; Operating Systems.</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="credentials-strip reveal">
+          <span class="cred-label">Professional Affiliations</span>
+          <div class="cred-list">
+            <span>IEEE Senior Member</span>
+            <span>CSI Life Member</span>
+            <span>ISTE Life Member</span>
+            <span>Reviewer &middot; IEEE / Springer</span>
+            <span>SPPU Approved Ph.D. &amp; PG Guide</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         PUBLICATIONS & INTERACTIVE RESEARCH FILTER
+         ===================================================================== -->
+    <section class="section" id="publications">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Scholarly Output</span>
+          <h2 class="section-title">Publications &amp; Patents</h2>
+          <p class="section-subtitle">
+            Curated selection of peer-reviewed IEEE/Scopus journal articles, international conference proceedings, and Indian patents. Select any entry to inspect abstracts and export IEEE, APA, or BibTeX citations.
+          </p>
+        </div>
+
+        <div class="pub-toolbar reveal">
+          <div class="filter-tabs" role="tablist" aria-label="Filter research by type" id="pubFilterTabs">
+            <button type="button" class="filter-tab active" role="tab" aria-selected="true" data-filter="all">
+              All <span class="tab-count tabular" id="count-all">6</span>
+            </button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="journal">
+              Journals <span class="tab-count tabular" id="count-journal">2</span>
+            </button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="conference">
+              Conferences <span class="tab-count tabular" id="count-conference">2</span>
+            </button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="patent">
+              Patents <span class="tab-count tabular" id="count-patent">2</span>
+            </button>
+          </div>
+
+          <div class="pub-search-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"/>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+            </svg>
+            <label for="pubSearch" class="sr-only">Search publications and patents</label>
+            <input type="search" id="pubSearch" class="pub-search" placeholder="Search title, venue, or patent no&hellip;" autocomplete="off">
+          </div>
+        </div>
+
+        <div class="pub-list" id="pubList" aria-live="polite"></div>
+
+        <p class="pub-note">
+          Representative sample catalog of 6 IEEE/Scopus papers and Indian patent records. Entries can be updated directly in the <code>PUBLICATIONS</code> array inside this HTML file.
+        </p>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SPONSORED PROJECTS & CONSULTANCY
+         ===================================================================== -->
+    <section class="section section--alt" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Funded R&amp;D</span>
+          <h2 class="section-title">Sponsored Projects &amp; Consultancy</h2>
+          <p class="section-subtitle">
+            Translational research grants, laboratory modernization initiatives, and industrial collaborations executed at DYPCOEI.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card reveal">
+            <div class="project-top">
+              <span class="project-agency">SPPU &middot; ASPIRE Grant</span>
+              <span class="project-status">Ongoing</span>
+            </div>
+            <h3>Edge-Assisted Acoustic Anomaly Detection for SME Manufacturing</h3>
+            <p>Deploying low-cost ARM Cortex-M nodes with quantized autoencoders to detect bearing faults early in Talegaon&ndash;Chakan industrial workshops.</p>
+            <div class="project-footer">
+              <span class="project-grant tabular">&#8377; 4.5 Lakhs</span>
+              <span class="project-tenure tabular">2024 &ndash; 2026 &middot; PI</span>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-top">
+              <span class="project-agency">AICTE &middot; MODROB</span>
+              <span class="project-status project-status--completed">Completed</span>
+            </div>
+            <h3>Modernization of Edge Computing &amp; IoT Security Laboratory</h3>
+            <p>Established an industry-grade testbed featuring SDR kits, LoRaWAN gateways, GPU inference workstations, and HIL simulation modules for UG/PG scholars.</p>
+            <div class="project-footer">
+              <span class="project-grant tabular">&#8377; 14.8 Lakhs</span>
+              <span class="project-tenure tabular">2021 &ndash; 2023 &middot; Co-PI</span>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-top">
+              <span class="project-agency">Industry Consultancy</span>
+              <span class="project-status project-status--completed">Completed</span>
+            </div>
+            <h3>Telemetry Firmware Audit &amp; Secure OTA Pipeline Design</h3>
+            <p>Consultancy engagement with a Pune automotive Tier-1 supplier to harden MQTT telemetry ingestion and implement signed delta firmware updates.</p>
+            <div class="project-footer">
+              <span class="project-grant tabular">&#8377; 6.2 Lakhs</span>
+              <span class="project-tenure tabular">2022 &ndash; 2023 &middot; Lead</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         TEACHING & MENTORSHIP
+         ===================================================================== -->
+    <section class="section" id="teaching">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Pedagogy &amp; Mentorship</span>
+          <h2 class="section-title">Teaching Portfolio</h2>
+          <p class="section-subtitle">
+            Courses delivered under the SPPU engineering curriculum combining mathematical rigor, open-source labs, and capstone problem solving.
+          </p>
+        </div>
+
+        <div class="teaching-grid">
+          <div class="course-table reveal" aria-label="Courses taught">
+            <div class="course-row">
+              <span class="course-code">410244</span>
+              <div>
+                <div class="course-name">Machine Learning &amp; Edge AI</div>
+                <div class="course-desc">Model optimization, quantization, TinyML deployment &amp; evaluation</div>
+              </div>
+              <span class="course-level">B.E. Final Year</span>
+            </div>
+
+            <div class="course-row">
+              <span class="course-code">310245</span>
+              <div>
+                <div class="course-name">Computer Networks &amp; Security</div>
+                <div class="course-desc">Protocol engineering, TLS 1.3, intrusion detection &amp; network hardening</div>
+              </div>
+              <span class="course-level">T.E. Sem V</span>
+            </div>
+
+            <div class="course-row">
+              <span class="course-code">410250</span>
+              <div>
+                <div class="course-name">Embedded Systems &amp; IoT</div>
+                <div class="course-desc">RTOS scheduling, sensor fusion, LoRaWAN &amp; low-power telemetry</div>
+              </div>
+              <span class="course-level">B.E. Elective</span>
+            </div>
+
+            <div class="course-row">
+              <span class="course-code">510101</span>
+              <div>
+                <div class="course-name">Distributed Systems Architecture</div>
+                <div class="course-desc">Consensus protocols, fault tolerance &amp; federated orchestration</div>
+              </div>
+              <span class="course-level">M.E. PG</span>
+            </div>
+
+            <div class="course-row">
+              <span class="course-code">210252</span>
+              <div>
+                <div class="course-name">Data Structures &amp; Algorithms</div>
+                <div class="course-desc">Asymptotic complexity, graph algorithms &amp; memory-conscious C++</div>
+              </div>
+              <span class="course-level">S.E. Core</span>
+            </div>
+          </div>
+
+          <aside class="mentorship-panel reveal">
+            <h3>Research Supervision &amp; Impact</h3>
+            <p>
+              Committed to cultivating independent thinkers through structured lab seminars, peer-review bootcamps, and co-mentoring early-stage hardware and AI ventures.
+            </p>
+            <div class="mentor-stats">
+              <div class="mentor-stat">
+                <div class="mentor-num tabular">04</div>
+                <div class="mentor-label">Ph.D. Scholars Supervised</div>
+              </div>
+              <div class="mentor-stat">
+                <div class="mentor-num tabular">18+</div>
+                <div class="mentor-label">M.E. Dissertations Guided</div>
+              </div>
+              <div class="mentor-stat">
+                <div class="mentor-num tabular">55+</div>
+                <div class="mentor-label">B.E. Capstone Teams</div>
+              </div>
+              <div class="mentor-stat">
+                <div class="mentor-num tabular">12</div>
+                <div class="mentor-label">FDPs &amp; Workshops Led</div>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         CONTACT SECTION
+         ===================================================================== -->
+    <section class="section section--alt" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Academic Correspondence</span>
+          <h2 class="section-title">Connect &amp; Collaborate</h2>
+          <p class="section-subtitle">
+            Open to research collaborations, doctoral supervision inquiries, keynote invitations, and industry consultancy engagements.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-card reveal">
+            <div class="contact-item">
+              <div class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="4" width="20" height="16" rx="2"/>
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+                </svg>
+              </div>
+              <div>
+                <div class="contact-item-label">Official Email</div>
+                <div class="contact-item-val" id="facultyEmail">hod.comp@dypcoei.edu.in</div>
+                <button type="button" class="copy-inline-btn" id="copyEmailBtn">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="9" y="9" width="13" height="13" rx="2" ry="2"/>
+                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+                  </svg>
+                  Copy email address
+                </button>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                  <circle cx="12" cy="10" r="3"/>
+                </svg>
+              </div>
+              <div>
+                <div class="contact-item-label">Department Office</div>
+                <div class="contact-item-val">HOD Cabin, 2nd Floor, Academic Block A<br>DYPCOEI, Varale, Talegaon, Pune &ndash; 410507</div>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"/>
+                  <polyline points="12 6 12 12 16 14"/>
+                </svg>
+              </div>
+              <div>
+                <div class="contact-item-label">Student &amp; Visitor Hours</div>
+                <div class="contact-item-val">Monday &ndash; Friday &middot; 10:30 AM &ndash; 4:30 PM IST<br><span style="font-weight:400;font-size:0.86rem;color:var(--text-muted);">Prior email appointment appreciated for industry visits.</span></div>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                </svg>
+              </div>
+              <div>
+                <div class="contact-item-label">Department Desk</div>
+                <div class="contact-item-val tabular">+91 (02114) 224-XXX (Sample Extension)</div>
+              </div>
+            </div>
+          </div>
+
+          <form class="inquiry-form reveal" id="inquiryForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="inqName">Full Name</label>
+                <input type="text" id="inqName" class="form-control" placeholder="e.g., Prof. Sneha Joshi" required>
+              </div>
+              <div class="form-group">
+                <label for="inqEmail">Institutional Email</label>
+                <input type="email" id="inqEmail" class="form-control" placeholder="name@institution.edu.in" required>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="inqTopic">Inquiry Subject</label>
+              <select id="inqTopic" class="form-control" required>
+                <option value="Research Collaboration">Research Collaboration / Co-Authorship</option>
+                <option value="Ph.D. / PG Supervision">Ph.D. / M.E. Supervision Inquiry</option>
+                <option value="Keynote / FDP Invitation">Keynote Lecture / FDP / Reviewer Invite</option>
+                <option value="Industry Consultancy">Industry Consultancy / MoU</option>
+                <option value="General Academic">General Academic Correspondence</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="inqMessage">Message</label>
+              <textarea id="inqMessage" class="form-control" placeholder="Share a brief overview of your research topic, event dates, or collaboration proposal&hellip;" required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width:100%;">
+              Send Academic Inquiry
+              <svg class="btn-accent-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="22" y1="2" x2="11" y2="13"/>
+                <polygon points="22 2 15 22 11 13 2 9 22 2"/>
+              </svg>
+            </button>
+
+            <div class="form-feedback" id="formFeedback" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =====================================================================
+       DARK NAVY FOOTER
+       ===================================================================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand-name">Dr. Arvind Kulkarni</div>
+          <div class="footer-brand-role">Professor &amp; HOD &middot; Computer Engineering</div>
+          <p class="footer-bio">
+            Committed to rigorous academic research, patentable student innovation, and ethical engineering leadership at DYPCOEI, Pune.
+          </p>
+
+          <div class="academic-links" aria-label="Academic and professional profiles">
+            <a class="academic-link" href="https://scholar.google.com/" target="_blank" rel="noopener noreferrer" aria-label="Google Scholar profile">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+                <path d="M6 12v5c3 3 9 3 12 0v-5"/>
+              </svg>
+              Google Scholar
+            </a>
+            <a class="academic-link" href="https://orcid.org/" target="_blank" rel="noopener noreferrer" aria-label="ORCID profile">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="9"/>
+                <line x1="9" y1="10" x2="9" y2="16"/>
+                <circle cx="9" cy="7.5" r="0.6" fill="currentColor"/>
+                <path d="M12.5 16v-6h2.2a3 3 0 0 1 0 6h-2.2z"/>
+              </svg>
+              ORCID
+            </a>
+            <a class="academic-link" href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/>
+                <rect x="2" y="9" width="4" height="12"/>
+                <circle cx="4" cy="4" r="2"/>
+              </svg>
+              LinkedIn
+            </a>
+            <a class="academic-link" href="https://www.scopus.com/" target="_blank" rel="noopener noreferrer" aria-label="Scopus profile">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
+                <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+                <line x1="9" y1="8" x2="16" y2="8"/>
+                <line x1="9" y1="12" x2="14" y2="12"/>
+              </svg>
+              Scopus
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Navigation</h3>
+          <ul class="footer-nav">
+            <li><a href="#about">About</a></li>
+            <li><a href="#qualifications">Qualifications</a></li>
+            <li><a href="#publications">Publications &amp; Patents</a></li>
+            <li><a href="#projects">Funded Projects</a></li>
+            <li><a href="#teaching">Teaching</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Campus Address</h3>
+          <address class="footer-address">
+            <strong>Dr. D. Y. Patil College of Engineering and Innovation</strong>
+            Sr. No. 27/A/1/2C, Near Talegaon Railway Station,<br>
+            A/P Varale, Talegaon, Taluka: Maval,<br>
+            District: Pune, Maharashtra &ndash; 410507, India
+          </address>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-copy">&copy; <span id="currentYear">2026</span> Dr. Arvind Kulkarni &middot; DYPCOEI, Pune. All rights reserved.</p>
+        <p class="footer-credit">
+          <span class="footer-credit-dot" aria-hidden="true"></span>
+          <span>Designed by DYPCOEI Incubation Center</span>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =====================================================================
+       EXPANDABLE CITATION MODAL
+       ===================================================================== -->
+  <div class="modal-backdrop" id="citationModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
+    <div class="modal-dialog" role="document">
+      <div class="modal-header">
+        <div>
+          <div class="pub-badges" id="modalBadges" style="margin-bottom:0;"></div>
+          <h3 class="modal-title" id="modalTitle">Citation Details</h3>
+        </div>
+        <button type="button" class="modal-close" id="modalCloseBtn" aria-label="Close citation modal">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="18" y1="6" x2="6" y2="18"/>
+            <line x1="6" y1="6" x2="18" y2="18"/>
+          </svg>
+        </button>
+      </div>
+
+      <div class="modal-body">
+        <p id="modalMeta" style="font-size:0.86rem;color:var(--text-muted);margin-bottom:1rem;"></p>
+        <div class="modal-abstract" id="modalAbstract"></div>
+
+        <div class="cite-tabs" role="tablist" aria-label="Citation formats">
+          <button type="button" class="cite-tab active" role="tab" aria-selected="true" data-cite-fmt="ieee">IEEE</button>
+          <button type="button" class="cite-tab" role="tab" aria-selected="false" data-cite-fmt="apa">APA</button>
+          <button type="button" class="cite-tab" role="tab" aria-selected="false" data-cite-fmt="bibtex">BibTeX</button>
+        </div>
+
+        <pre class="citation-box" id="citationBox" tabindex="0"></pre>
+
+        <div class="modal-footer-actions">
+          <span class="copy-status" id="copyStatus" aria-live="polite">Citation copied to clipboard</span>
+          <div style="display:flex;gap:0.65rem;">
+            <button type="button" class="btn btn-secondary" id="modalCloseFooterBtn" style="padding:0.62rem 1.15rem;font-size:0.86rem;">Close</button>
+            <button type="button" class="btn btn-primary" id="copyCitationBtn" style="padding:0.62rem 1.25rem;font-size:0.86rem;">
+              <svg class="btn-accent-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="9" y="9" width="13" height="13" rx="2" ry="2"/>
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+              </svg>
+              Copy Citation
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    (function () {
+      'use strict';
+
+      /* ===================================================================
+         REPRESENTATIVE PUBLICATIONS & PATENTS DATA (6 Entries)
+         Customize titles, authors, DOIs, and patent numbers directly below.
+         =================================================================== */
+      const PUBLICATIONS = [
+        {
+          id: 'pub-1',
+          type: 'journal',
+          typeLabel: 'IEEE Journal',
+          indexBadge: 'SCIE · Scopus Q1',
+          year: 2024,
+          title: 'Energy-Aware Federated Learning for Edge-Assisted Intrusion Detection in Industrial IoT Networks',
+          authors: '<strong>A. Kulkarni</strong>, R. Deshpande, and S. Patil',
+          venue: '<em>IEEE Transactions on Industrial Informatics</em>, vol. 20, no. 4, pp. 5812–5824, Apr. 2024.',
+          identifierLabel: 'DOI',
+          identifier: '10.1109/TII.2024.3318402',
+          abstract: 'Proposes a lightweight federated intrusion detection architecture enabling heterogeneous industrial gateways to collaboratively identify zero-day network anomalies without centralizing raw telemetry. Achieves a 97.4% macro-F1 score with 38% lower uplink communication overhead than baseline FedAvg.',
+          citations: {
+            ieee: 'A. Kulkarni, R. Deshpande, and S. Patil, "Energy-Aware Federated Learning for Edge-Assisted Intrusion Detection in Industrial IoT Networks," IEEE Trans. Ind. Informat., vol. 20, no. 4, pp. 5812–5824, Apr. 2024, doi: 10.1109/TII.2024.3318402.',
+            apa: 'Kulkarni, A., Deshpande, R., & Patil, S. (2024). Energy-aware federated learning for edge-assisted intrusion detection in industrial IoT networks. IEEE Transactions on Industrial Informatics, 20(4), 5812–5824. https://doi.org/10.1109/TII.2024.3318402',
+            bibtex: `@article{kulkarni2024energy,\n  author  = {Kulkarni, Arvind and Deshpande, R. and Patil, S.},\n  title   = {Energy-Aware Federated Learning for Edge-Assisted Intrusion Detection in Industrial IoT Networks},\n  journal = {IEEE Transactions on Industrial Informatics},\n  volume  = {20},\n  number  = {4},\n  pages   = {5812--5824},\n  year    = {2024},\n  doi     = {10.1109/TII.2024.3318402}\n}`
+          }
+        },
+        {
+          id: 'pub-2',
+          type: 'journal',
+          typeLabel: 'Scopus Journal',
+          indexBadge: 'Scopus · Springer',
+          year: 2023,
+          title: 'Adaptive TinyML Quantization Framework for Real-Time Structural Health Monitoring on Low-Power Microcontrollers',
+          authors: 'M. Joshi, <strong>A. Kulkarni</strong>, and P. Nair',
+          venue: '<em>Journal of Reliable Intelligent Environments</em>, vol. 9, no. 3, pp. 311–328, Sep. 2023.',
+          identifierLabel: 'DOI',
+          identifier: '10.1007/s40860-023-00214-7',
+          abstract: 'Introduces a mixed-precision INT8/INT4 post-training quantization pipeline tailored to vibration-based structural crack detection on ARM Cortex-M4 nodes. Reduces SRAM footprint by 61% while maintaining sub-14 ms inference latency on battery-powered field units.',
+          citations: {
+            ieee: 'M. Joshi, A. Kulkarni, and P. Nair, "Adaptive TinyML Quantization Framework for Real-Time Structural Health Monitoring on Low-Power Microcontrollers," J. Reliab. Intell. Environ., vol. 9, no. 3, pp. 311–328, Sep. 2023, doi: 10.1007/s40860-023-00214-7.',
+            apa: 'Joshi, M., Kulkarni, A., & Nair, P. (2023). Adaptive TinyML quantization framework for real-time structural health monitoring on low-power microcontrollers. Journal of Reliable Intelligent Environments, 9(3), 311–328. https://doi.org/10.1007/s40860-023-00214-7',
+            bibtex: `@article{joshi2023adaptive,\n  author  = {Joshi, M. and Kulkarni, Arvind and Nair, P.},\n  title   = {Adaptive TinyML Quantization Framework for Real-Time Structural Health Monitoring on Low-Power Microcontrollers},\n  journal = {Journal of Reliable Intelligent Environments},\n  volume  = {9},\n  number  = {3},\n  pages   = {311--328},\n  year    = {2023},\n  doi     = {10.1007/s40860-023-00214-7}\n}`
+          }
+        },
+        {
+          id: 'pub-3',
+          type: 'conference',
+          typeLabel: 'IEEE Conference',
+          indexBadge: 'IEEE Xplore · Scopus',
+          year: 2024,
+          title: 'Lightweight Post-Quantum Key Exchange Protocol for Smart Campus V2X Sensor Nodes',
+          authors: '<strong>A. Kulkarni</strong>, V. Gokhale, and N. Shinde',
+          venue: '<em>Proc. IEEE Int. Conf. on Smart Technologies for Power, Energy and Control (STPEC)</em>, pp. 1–6, Dec. 2024.',
+          identifierLabel: 'DOI',
+          identifier: '10.1109/STPEC61240.2024.10592114',
+          abstract: 'Evaluates a lattice-based hybrid key encapsulation scheme optimized for ESP32-S3 and STM32 microcontrollers operating in high-density campus vehicle-to-everything networks. Demonstrates resistance to harvest-now-decrypt-later threats with handshake latency under 29 ms.',
+          citations: {
+            ieee: 'A. Kulkarni, V. Gokhale, and N. Shinde, "Lightweight Post-Quantum Key Exchange Protocol for Smart Campus V2X Sensor Nodes," in Proc. IEEE Int. Conf. Smart Technol. Power Energy Control (STPEC), Dec. 2024, pp. 1–6, doi: 10.1109/STPEC61240.2024.10592114.',
+            apa: 'Kulkarni, A., Gokhale, V., & Shinde, N. (2024). Lightweight post-quantum key exchange protocol for smart campus V2X sensor nodes. In Proceedings of the IEEE International Conference on Smart Technologies for Power, Energy and Control (STPEC) (pp. 1–6). https://doi.org/10.1109/STPEC61240.2024.10592114',
+            bibtex: `@inproceedings{kulkarni2024pqc,\n  author    = {Kulkarni, Arvind and Gokhale, V. and Shinde, N.},\n  title     = {Lightweight Post-Quantum Key Exchange Protocol for Smart Campus V2X Sensor Nodes},\n  booktitle = {Proceedings of the IEEE International Conference on Smart Technologies for Power, Energy and Control (STPEC)},\n  pages     = {1--6},\n  year      = {2024},\n  doi       = {10.1109/STPEC61240.2024.10592114}\n}`
+          }
+        },
+        {
+          id: 'pub-4',
+          type: 'conference',
+          typeLabel: 'IEEE Conference',
+          indexBadge: 'IEEE PuneCon · Scopus',
+          year: 2023,
+          title: 'Transformer-Guided Anomaly Localization in Multi-Spectral Agricultural Drone Imagery',
+          authors: 'S. Kulkarni, <strong>A. Kulkarni</strong>, and D. Bhosale',
+          venue: '<em>Proc. IEEE Pune Section International Conference (PuneCon)</em>, Pune, India, pp. 1–7, Dec. 2023.',
+          identifierLabel: 'DOI',
+          identifier: '10.1109/PuneCon58714.2023.10450119',
+          abstract: 'Presents a compact vision-transformer decoder fusing RGB and NIR spectral bands to identify early-stage crop blight across Maval agricultural plots. Outperforms CNN baselines by 4.8% IoU on field-captured imagery with variable illumination.',
+          citations: {
+            ieee: 'S. Kulkarni, A. Kulkarni, and D. Bhosale, "Transformer-Guided Anomaly Localization in Multi-Spectral Agricultural Drone Imagery," in Proc. IEEE PuneCon, Pune, India, Dec. 2023, pp. 1–7, doi: 10.1109/PuneCon58714.2023.10450119.',
+            apa: 'Kulkarni, S., Kulkarni, A., & Bhosale, D. (2023). Transformer-guided anomaly localization in multi-spectral agricultural drone imagery. In Proceedings of the IEEE Pune Section International Conference (PuneCon) (pp. 1–7). https://doi.org/10.1109/PuneCon58714.2023.10450119',
+            bibtex: `@inproceedings{kulkarni2023transformer,\n  author    = {Kulkarni, S. and Kulkarni, Arvind and Bhosale, D.},\n  title     = {Transformer-Guided Anomaly Localization in Multi-Spectral Agricultural Drone Imagery},\n  booktitle = {Proceedings of the IEEE Pune Section International Conference (PuneCon)},\n  address   = {Pune, India},\n  pages     = {1--7},\n  year      = {2023},\n  doi       = {10.1109/PuneCon58714.2023.10450119}\n}`
+          }
+        },
+        {
+          id: 'pub-5',
+          type: 'patent',
+          typeLabel: 'Granted Patent',
+          indexBadge: 'IPO India · Granted',
+          year: 2024,
+          title: 'System and Method for Edge-Native Predictive Maintenance of Rotating Industrial Machinery Using Dual-Sensor Fusion',
+          authors: '<strong>A. Kulkarni</strong>, R. Deshpande, and T. Mahajan (Applicants: DYPCOEI)',
+          venue: '<em>Indian Patent Office (Mumbai Jurisdiction)</em>, Granted Feb. 2024.',
+          identifierLabel: 'Patent No.',
+          identifier: 'IN-482190 (App: 202321048219 A)',
+          abstract: 'A ruggedized embedded hardware-software apparatus combining tri-axial MEMS accelerometer signatures with non-contact thermal imaging to predict bearing and shaft misalignment locally on factory equipment prior to catastrophic downtime.',
+          citations: {
+            ieee: 'A. Kulkarni, R. Deshpande, and T. Mahajan, "System and Method for Edge-Native Predictive Maintenance of Rotating Industrial Machinery Using Dual-Sensor Fusion," Indian Patent IN-482190 (App. No. 202321048219 A), Granted Feb. 2024.',
+            apa: 'Kulkarni, A., Deshpande, R., & Mahajan, T. (2024). System and method for edge-native predictive maintenance of rotating industrial machinery using dual-sensor fusion (Indian Patent No. IN-482190; Application No. 202321048219 A). Intellectual Property India.',
+            bibtex: `@misc{kulkarni2024patent_predictive,\n  author       = {Kulkarni, Arvind and Deshpande, R. and Mahajan, T.},\n  title        = {System and Method for Edge-Native Predictive Maintenance of Rotating Industrial Machinery Using Dual-Sensor Fusion},\n  howpublished = {Indian Patent No. IN-482190, Application No. 202321048219 A},\n  year         = {2024},\n  note         = {Granted Feb. 2024, Intellectual Property India}\n}`
+          }
+        },
+        {
+          id: 'pub-6',
+          type: 'patent',
+          typeLabel: 'Published Patent',
+          indexBadge: 'IPO India · Published',
+          year: 2024,
+          title: 'Automated Solar-Powered LoRaWAN Node for Micro-Climate Soil Moisture Telemetry and Adaptive Irrigation',
+          authors: '<strong>A. Kulkarni</strong>, P. Chavan, and K. Inamdar (DYPCOEI Incubation Center)',
+          venue: '<em>Indian Patent Office Journal</em>, Published Oct. 2024.',
+          identifierLabel: 'App. No.',
+          identifier: '202421073541 A',
+          abstract: 'An autonomous solar-harvesting agricultural field node integrating capacitive soil probes, ambient humidity estimation, and scheduled LoRaWAN uplinks to actuate drip irrigation valves while minimizing water consumption by up to 27%.',
+          citations: {
+            ieee: 'A. Kulkarni, P. Chavan, and K. Inamdar, "Automated Solar-Powered LoRaWAN Node for Micro-Climate Soil Moisture Telemetry and Adaptive Irrigation," Indian Patent App. No. 202421073541 A, Published Oct. 2024.',
+            apa: 'Kulkarni, A., Chavan, P., & Inamdar, K. (2024). Automated solar-powered LoRaWAN node for micro-climate soil moisture telemetry and adaptive irrigation (Indian Patent Application No. 202421073541 A). Intellectual Property India.',
+            bibtex: `@misc{kulkarni2024patent_lorawan,\n  author       = {Kulkarni, Arvind and Chavan, P. and Inamdar, K.},\n  title        = {Automated Solar-Powered LoRaWAN Node for Micro-Climate Soil Moisture Telemetry and Adaptive Irrigation},\n  howpublished = {Indian Patent Application No. 202421073541 A},\n  year         = {2024},\n  note         = {Published Oct. 2024, Intellectual Property India}\n}`
+          }
+        }
+      ];
+
+      /* ===================================================================
+         UTILITY: TOAST & CLIPBOARD (works cleanly even on file://)
+         =================================================================== */
+      const toastEl = document.getElementById('toast');
+      let toastTimer = null;
+
+      function showToast(msg) {
+        toastEl.textContent = msg;
+        toastEl.classList.add('show');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => toastEl.classList.remove('show'), 2800);
+      }
+
+      async function copyText(text) {
+        try {
+          if (navigator.clipboard && window.isSecureContext) {
+            await navigator.clipboard.writeText(text);
+            return true;
+          }
+        } catch (_) { /* fall through */ }
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.setAttribute('readonly', '');
+        ta.style.position = 'fixed';
+        ta.style.top = '-9999px';
+        document.body.appendChild(ta);
+        ta.select();
+        let ok = false;
+        try { ok = document.execCommand('copy'); } catch (_) { ok = false; }
+        document.body.removeChild(ta);
+        return ok;
+      }
+
+      /* ===================================================================
+         NAVBAR: GLASS SCROLL EFFECT, MOBILE DRAWER & SCROLL SPY
+         =================================================================== */
+      const navbar = document.getElementById('navbar');
+      const navToggle = document.getElementById('navToggle');
+      const mobileMenu = document.getElementById('mobileMenu');
+      const allNavAnchors = document.querySelectorAll('.nav-links a, .mobile-menu a');
+      const sections = Array.from(document.querySelectorAll('main section[id]'));
+
+      function handleScroll() {
+        navbar.classList.toggle('scrolled', window.scrollY > 18);
+
+        const scrollPos = window.scrollY + 130;
+        let currentId = sections[0]?.id || '';
+        for (const sec of sections) {
+          if (sec.offsetTop <= scrollPos) {
+            currentId = sec.id;
+          }
+        }
+        allNavAnchors.forEach(a => {
+          const match = a.getAttribute('href') === `#${currentId}`;
+          a.classList.toggle('active', match);
+        });
+      }
+
+      window.addEventListener('scroll', handleScroll, { passive: true });
+      handleScroll();
+
+      navToggle.addEventListener('click', () => {
+        const isOpen = mobileMenu.classList.toggle('open');
+        navToggle.setAttribute('aria-expanded', String(isOpen));
+      });
+
+      mobileMenu.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', () => {
+          mobileMenu.classList.remove('open');
+          navToggle.setAttribute('aria-expanded', 'false');
+        });
+      });
+
+      /* ===================================================================
+         ANIMATED STATS COUNTER
+         =================================================================== */
+      const counters = document.querySelectorAll('.counter');
+      const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      function animateCounter(el) {
+        const target = parseInt(el.dataset.target, 10);
+        const pad = el.dataset.pad === 'true';
+        if (prefersReduced) {
+          el.textContent = pad ? String(target).padStart(2, '0') : String(target);
+          return;
+        }
+        const duration = 1100;
+        const start = performance.now();
+        function step(now) {
+          const p = Math.min(1, (now - start) / duration);
+          const eased = 1 - Math.pow(1 - p, 3);
+          const val = Math.round(eased * target);
+          el.textContent = pad ? String(val).padStart(2, '0') : String(val);
+          if (p < 1) requestAnimationFrame(step);
+        }
+        requestAnimationFrame(step);
+      }
+
+      const heroObserver = new IntersectionObserver((entries, obs) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            counters.forEach(animateCounter);
+            obs.disconnect();
+          }
+        });
+      }, { threshold: 0.35 });
+
+      const statsStrip = document.querySelector('.stats-strip');
+      if (statsStrip) heroObserver.observe(statsStrip);
+
+      /* ===================================================================
+         SCROLL REVEAL ANIMATIONS (IntersectionObserver)
+         =================================================================== */
+      const revealEls = document.querySelectorAll('.reveal');
+      if (prefersReduced || !('IntersectionObserver' in window)) {
+        revealEls.forEach(el => el.classList.add('visible'));
+      } else {
+        const revealObserver = new IntersectionObserver((entries, obs) => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('visible');
+              obs.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12, rootMargin: '0px 0px -30px 0px' });
+
+        revealEls.forEach(el => revealObserver.observe(el));
+      }
+
+      /* ===================================================================
+         TIMELINE FILTER (All / Experience / Education)
+         =================================================================== */
+      const tlFilterBtns = document.querySelectorAll('[data-tl-filter]');
+      const tlItems = document.querySelectorAll('#timeline .timeline-item');
+
+      tlFilterBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          const filter = btn.dataset.tlFilter;
+          tlFilterBtns.forEach(b => {
+            const active = b === btn;
+            b.classList.toggle('active', active);
+            b.setAttribute('aria-selected', String(active));
+          });
+          tlItems.forEach(item => {
+            const show = filter === 'all' || item.dataset.category === filter;
+            item.classList.toggle('hidden', !show);
+            if (show) item.classList.add('visible');
+          });
+        });
+      });
+
+      /* ===================================================================
+         INTERACTIVE PUBLICATIONS FILTER & RENDER
+         =================================================================== */
+      const pubList = document.getElementById('pubList');
+      const filterTabs = document.querySelectorAll('#pubFilterTabs .filter-tab');
+      const pubSearch = document.getElementById('pubSearch');
+      let activeFilter = 'all';
+
+      // Populate dynamic tab counts
+      document.getElementById('count-all').textContent = PUBLICATIONS.length;
+      document.getElementById('count-journal').textContent = PUBLICATIONS.filter(p => p.type === 'journal').length;
+      document.getElementById('count-conference').textContent = PUBLICATIONS.filter(p => p.type === 'conference').length;
+      document.getElementById('count-patent').textContent = PUBLICATIONS.filter(p => p.type === 'patent').length;
+
+      function escapeHtml(str) {
+        return str.replace(/[&<>"']/g, c => ({
+          '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+        })[c]);
+      }
+
+      function renderPublications() {
+        const query = pubSearch.value.trim().toLowerCase();
+        const filtered = PUBLICATIONS.filter(p => {
+          const matchesType = activeFilter === 'all' || p.type === activeFilter;
+          if (!matchesType) return false;
+          if (!query) return true;
+          const haystack = `${p.title} ${p.venue} ${p.authors} ${p.identifier} ${p.typeLabel} ${p.year}`.toLowerCase();
+          return haystack.includes(query);
+        });
+
+        if (!filtered.length) {
+          pubList.innerHTML = `<div class="pub-empty">No publications or patents match <strong>&ldquo;${escapeHtml(query)}&rdquo;</strong>. Try another keyword or switch category.</div>`;
+          return;
+        }
+
+        pubList.innerHTML = filtered.map(p => `
+          <article class="pub-card" data-type="${p.type}">
+            <div>
+              <div class="pub-badges">
+                <span class="pub-type pub-type--${p.type}">${escapeHtml(p.typeLabel)}</span>
+                <span class="pub-index">${escapeHtml(p.indexBadge)}</span>
+                <span class="pub-year tabular">${p.year}</span>
+              </div>
+              <h3 class="pub-title" data-open-modal="${p.id}" tabindex="0" role="button">${escapeHtml(p.title)}</h3>
+              <p class="pub-authors">${p.authors}</p>
+              <p class="pub-venue">
+                ${p.venue}
+                <span class="pub-id">${escapeHtml(p.identifierLabel)}: ${escapeHtml(p.identifier)}</span>
+              </p>
+            </div>
+            <div class="pub-actions">
+              <button type="button" class="btn btn-ghost-gold" data-open-modal="${p.id}">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                  <polyline points="14 2 14 8 20 8"/>
+                  <line x1="8" y1="13" x2="16" y2="13"/>
+                  <line x1="8" y1="17" x2="13" y2="17"/>
+                </svg>
+                Cite &amp; Details
+              </button>
+            </div>
+          </article>
+        `).join('');
+      }
+
+      filterTabs.forEach(tab => {
+        tab.addEventListener('click', () => {
+          activeFilter = tab.dataset.filter;
+          filterTabs.forEach(t => {
+            const active = t === tab;
+            t.classList.toggle('active', active);
+            t.setAttribute('aria-selected', String(active));
+          });
+          renderPublications();
+        });
+      });
+
+      pubSearch.addEventListener('input', renderPublications);
+      renderPublications();
+
+      /* ===================================================================
+         EXPANDABLE CITATION MODAL
+         =================================================================== */
+      const modal = document.getElementById('citationModal');
+      const modalBadges = document.getElementById('modalBadges');
+      const modalTitle = document.getElementById('modalTitle');
+      const modalMeta = document.getElementById('modalMeta');
+      const modalAbstract = document.getElementById('modalAbstract');
+      const citationBox = document.getElementById('citationBox');
+      const copyCitationBtn = document.getElementById('copyCitationBtn');
+      const copyStatus = document.getElementById('copyStatus');
+      const citeTabs = document.querySelectorAll('.cite-tab');
+
+      let currentPub = null;
+      let currentFmt = 'ieee';
+      let lastTrigger = null;
+
+      function updateCitationView() {
+        if (!currentPub) return;
+        citationBox.textContent = currentPub.citations[currentFmt];
+        citeTabs.forEach(t => {
+          const active = t.dataset.citeFmt === currentFmt;
+          t.classList.toggle('active', active);
+          t.setAttribute('aria-selected', String(active));
+        });
+        copyStatus.classList.remove('show');
+      }
+
+      function openModal(pubId, triggerEl) {
+        const pub = PUBLICATIONS.find(p => p.id === pubId);
+        if (!pub) return;
+        currentPub = pub;
+        currentFmt = 'ieee';
+        lastTrigger = triggerEl || document.activeElement;
+
+        modalBadges.innerHTML = `
+          <span class="pub-type pub-type--${pub.type}">${escapeHtml(pub.typeLabel)}</span>
+          <span class="pub-index">${escapeHtml(pub.indexBadge)}</span>
+          <span class="pub-index tabular">${pub.year}</span>
+        `;
+        modalTitle.textContent = pub.title;
+        modalMeta.innerHTML = `${pub.authors} &middot; ${pub.venue} <span class="pub-id">${escapeHtml(pub.identifierLabel)}: ${escapeHtml(pub.identifier)}</span>`;
+        modalAbstract.textContent = pub.abstract;
+        updateCitationView();
+
+        modal.classList.add('open');
+        modal.setAttribute('aria-hidden', 'false');
+        document.body.classList.add('modal-open');
+        document.getElementById('modalCloseBtn').focus();
+      }
+
+      function closeModal() {
+        modal.classList.remove('open');
+        modal.setAttribute('aria-hidden', 'true');
+        document.body.classList.remove('modal-open');
+        if (lastTrigger && typeof lastTrigger.focus === 'function') {
+          lastTrigger.focus();
+        }
+      }
+
+      pubList.addEventListener('click', e => {
+        const trigger = e.target.closest('[data-open-modal]');
+        if (trigger) openModal(trigger.dataset.openModal, trigger);
+      });
+
+      pubList.addEventListener('keydown', e => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          const trigger = e.target.closest('[data-open-modal]');
+          if (trigger && trigger.tagName !== 'BUTTON') {
+            e.preventDefault();
+            openModal(trigger.dataset.openModal, trigger);
+          }
+        }
+      });
+
+      citeTabs.forEach(tab => {
+        tab.addEventListener('click', () => {
+          currentFmt = tab.dataset.citeFmt;
+          updateCitationView();
+        });
+      });
+
+      copyCitationBtn.addEventListener('click', async () => {
+        if (!currentPub) return;
+        const ok = await copyText(currentPub.citations[currentFmt]);
+        copyStatus.textContent = ok
+          ? `${currentFmt.toUpperCase()} citation copied to clipboard`
+          : 'Select the text above to copy manually';
+        copyStatus.classList.add('show');
+        if (ok) showToast(`${currentFmt.toUpperCase()} citation copied`);
+      });
+
+      document.getElementById('modalCloseBtn').addEventListener('click', closeModal);
+      document.getElementById('modalCloseFooterBtn').addEventListener('click', closeModal);
+      modal.addEventListener('click', e => {
+        if (e.target === modal) closeModal();
+      });
+      document.addEventListener('keydown', e => {
+        if (e.key === 'Escape' && modal.classList.contains('open')) closeModal();
+      });
+
+      /* ===================================================================
+         COPY EMAIL & DOWNLOAD PRINT-READY CV
+         =================================================================== */
+      document.getElementById('copyEmailBtn').addEventListener('click', async () => {
+        const email = document.getElementById('facultyEmail').textContent.trim();
+        const ok = await copyText(email);
+        showToast(ok ? `Copied ${email}` : 'Unable to copy automatically');
+      });
+
+      document.getElementById('downloadCvBtn').addEventListener('click', () => {
+        const cvHtml = `<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Curriculum Vitae - Dr. Arvind Kulkarni (DYPCOEI)</title>
+<style>
+  body { font-family: Georgia, serif; color: #0F172A; max-width: 820px; margin: 40px auto; padding: 0 28px; line-height: 1.55; }
+  h1 { margin: 0 0 4px; font-size: 28px; }
+  .sub { font-family: Arial, sans-serif; font-size: 13px; color: #B45309; text-transform: uppercase; letter-spacing: 0.08em; font-weight: bold; }
+  .addr { font-family: Arial, sans-serif; font-size: 12.5px; color: #475569; margin: 8px 0 20px; padding-bottom: 14px; border-bottom: 2px solid #D97706; }
+  h2 { font-family: Arial, sans-serif; font-size: 13px; text-transform: uppercase; letter-spacing: 0.1em; color: #0F172A; border-bottom: 1px solid #CBD5E1; padding-bottom: 4px; margin-top: 24px; }
+  ul { padding-left: 18px; font-family: Arial, sans-serif; font-size: 13.5px; }
+  li { margin-bottom: 8px; }
+  .foot { margin-top: 32px; font-family: Arial, sans-serif; font-size: 11px; color: #64748B; text-align: center; border-top: 1px solid #E2E8F0; padding-top: 12px; }
+</style>
+</head>
+<body>
+  <h1>Dr. Arvind Kulkarni, Ph.D.</h1>
+  <div class="sub">Professor &amp; Head of Department &middot; Computer Engineering</div>
+  <div class="addr">
+    Dr. D. Y. Patil College of Engineering and Innovation (DYPCOEI)<br>
+    Sr. No. 27/A/1/2C, Near Talegaon Railway Station, A/P Varale, Talegaon, Tal. Maval, Dist. Pune, Maharashtra &ndash; 410507, India<br>
+    Email: hod.comp@dypcoei.edu.in &middot; Experience: 15+ Years &middot; Publications: 42+ &middot; Patents: 06
+  </div>
+  <h2>Academic Qualifications</h2>
+  <ul>
+    <li><strong>Ph.D. in Computer Engineering</strong> (2017) &mdash; Savitribai Phule Pune University (SPPU)</li>
+    <li><strong>M.E. in Computer Engineering</strong> (2011, Distinction) &mdash; College of Engineering, Pune (COEP)</li>
+    <li><strong>B.E. in Computer Engineering</strong> (2009, Distinction) &mdash; University of Pune</li>
+  </ul>
+  <h2>Experience &amp; Progression at DYPCOEI</h2>
+  <ul>
+    <li><strong>2022 &ndash; Present:</strong> Professor &amp; Head of Department (HOD), Computer Engineering, DYPCOEI, Pune</li>
+    <li><strong>2018 &ndash; 2022:</strong> Associate Professor &amp; R&amp;D Coordinator, DYPCOEI, Pune</li>
+    <li><strong>2013 &ndash; 2018:</strong> Assistant Professor, Computer Engineering, DYPCOEI, Pune</li>
+    <li><strong>2011 &ndash; 2013:</strong> Assistant Professor, Information Technology, SPPU Affiliated Institute, Pune</li>
+  </ul>
+  <h2>Selected IEEE / Scopus Publications &amp; Patents</h2>
+  <ul>
+    ${PUBLICATIONS.map(p => `<li>${p.citations.ieee}</li>`).join('\n    ')}
+  </ul>
+  <div class="foot">Prepared from the Executive Academic Portfolio &middot; Designed by DYPCOEI Incubation Center (Sample CV Template)</div>
+</body>
+</html>`;
+
+        const blob = new Blob([cvHtml], { type: 'text/html;charset=utf-8' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = 'Dr_Arvind_Kulkarni_CV_DYPCOEI.html';
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        setTimeout(() => URL.revokeObjectURL(url), 1000);
+        showToast('CV downloaded (print-ready HTML)');
+      });
+
+      /* ===================================================================
+         CONTACT FORM VALIDATION (Client-side preview)
+         =================================================================== */
+      const inquiryForm = document.getElementById('inquiryForm');
+      const formFeedback = document.getElementById('formFeedback');
+
+      inquiryForm.addEventListener('submit', e => {
+        e.preventDefault();
+        const name = document.getElementById('inqName').value.trim();
+        const email = document.getElementById('inqEmail').value.trim();
+        const topic = document.getElementById('inqTopic').value;
+        const message = document.getElementById('inqMessage').value.trim();
+        const emailValid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+
+        if (!name || !emailValid || message.length < 12) {
+          formFeedback.className = 'form-feedback show form-feedback--error';
+          formFeedback.textContent = 'Please provide your name, a valid email address, and a brief message (at least 12 characters).';
+          return;
+        }
+
+        formFeedback.className = 'form-feedback show form-feedback--success';
+        formFeedback.textContent = `Thank you, ${name}. Your inquiry regarding "${topic}" has been validated (demo mode — connect Formspree, EmailJS, or your institutional endpoint for live delivery).`;
+        inquiryForm.reset();
+        showToast('Inquiry validated successfully');
+      });
+
+      /* Current Year */
+      document.getElementById('currentYear').textContent = new Date().getFullYear();
+    })();
+  </script>
+</body>
+</html>
